@@ -54,5 +54,38 @@
         "text": "Alle Daten sind erfunden. Keine Schlüssel. Gesendet wird nichts."
       }
     ]
-  }
+  },
+  "uebungen": [
+    {
+      "titel": "Praxis · Dein System in drei *Versionen*",
+      "dauer": "09:20 bis 14:25 · allein oder zu zweit · Arbeitsblätter im Tab Praxis",
+      "schritte": [
+        {
+          "zeit": "bis 09:50",
+          "titel": "Version 1 · Plan",
+          "text": "Abteilung und Weg wählen, Ordner anlegen, README.md und SYSTEM.md schreiben. Verbinden, wenn deine Gruppe dran ist, und hochladen."
+        },
+        {
+          "zeit": "bis 11:45",
+          "titel": "Version 2 · Dein System läuft",
+          "text": "Agenten und Skill bauen, alle Fälle durchlaufen lassen – einer ist absichtlich falsch und wird gestoppt."
+        },
+        {
+          "zeit": "13:00 bis 14:25",
+          "titel": "Version 3 · Verbessert",
+          "text": "Ändern, Fremdtest, Regel schärfen, zurückholen und als neue Version hochladen."
+        },
+        {
+          "zeit": "ab 14:35",
+          "titel": "Vorstellung",
+          "text": "5 Minuten: SYSTEM.md, ein gutes Ergebnis, ein gestoppter Fehler, deine Verbesserung."
+        }
+      ],
+      "folien": [
+        3,
+        12,
+        13
+      ]
+    }
+  ]
 }

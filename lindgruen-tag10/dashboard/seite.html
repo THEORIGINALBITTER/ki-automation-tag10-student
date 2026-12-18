@@ -114,6 +114,7 @@ details>div{padding-bottom:14px}
 .karten b{display:block}
 .agenda-ziel{font-size:1.08em;margin:0 0 12px}
 .agenda-liste{list-style:none;padding-left:0;margin:0}.agenda-liste li{margin:10px 0}.agenda-liste li b{display:block}.agenda-liste li span{color:var(--leise)}
+.uebung-schritte{list-style:none;padding-left:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}.uebung-schritte li{border:1px solid var(--linie);border-radius:10px;padding:10px 12px}.uebung-schritte li b{display:block;margin-top:4px}.uebung-schritte li>span:last-child{color:var(--leise)}
 .korrektur{border:2px solid light-dark(#b3261e,#ff8a80);background:color-mix(in srgb,light-dark(#b3261e,#ff8a80) 7%,var(--flaeche));border-radius:10px;padding:10px 14px;margin-top:18px}.korrektur>b{color:light-dark(#b3261e,#ff8a80)}.korrektur p{margin-top:4px}.korrektur.hinweis{border-color:var(--akzent);background:color-mix(in srgb,var(--akzent) 6%,var(--flaeche))}.korrektur.hinweis>b{color:var(--akzent)}
 .notiz{border-left:3px solid var(--akzent);padding:8px 14px;margin-top:18px;background:var(--bg);border-radius:0 8px 8px 0}
 /* Lernpfad */
@@ -412,7 +413,15 @@ if (tag.agenda?.punkte?.length) {
   $('agenda').replaceChildren(agenda ? el('ul', {}, (agenda.daten.punkte || []).map(p => el('li', {}, akzent(p)))) : el('p', { class: 'leise' }, 'Keine Agenda-Folie.'));
 }
 $('ablaufliste').replaceChildren(...(ablauf?.daten.karten || []).map(k => el('div', {}, el('b', {}, k.titel), k.text)));
-$('uebungen').replaceChildren(...uebungen.map(f => {
+// Übungen: eigene Karten aus tag.json (uebungen: [{titel, dauer?, text?, schritte: [Text | {zeit, titel, text}], folien?}]) statt der Übungsfolien
+if (tag.uebungen?.length) $('uebungen').replaceChildren(...tag.uebungen.map(u => el('div', { class: 'karte', style: tag.uebungen.length === 1 ? 'grid-column:1/-1' : '' },
+  el('h3', { style: 'margin-top:0' }, akzent(u.titel || '')),
+  u.dauer ? el('p', { class: 'leise' }, u.dauer) : '',
+  u.text ? el('p', {}, akzent(u.text)) : '',
+  el('ol', { class: 'uebung-schritte' }, (u.schritte || []).map(p => typeof p === 'string' ? el('li', {}, akzent(p))
+    : el('li', {}, p.zeit ? el('span', { class: 'marke akzent' }, p.zeit) : '', el('b', {}, akzent(p.titel || '')), p.text ? el('span', {}, akzent(p.text)) : ''))),
+  u.folien ? el('p', { class: 'leise', style: 'margin-top:8px' }, 'Folie ' + u.folien.join(', ')) : '')));
+else $('uebungen').replaceChildren(...uebungen.map(f => {
   const d = f.daten;
   const k = el('div', { class: 'karte' }, el('h3', { style: 'margin-top:0' }, akzent(d.titel)));
   if (d.dauer) k.append(el('p', { class: 'leise' }, d.dauer));
