@@ -1,0 +1,483 @@
+{
+ "titel": "Wie baust du ein *Abteilungs-System*?",
+ "einleitung": "Erst der rote Faden bis heute, dann sechs Stationen: vom Ordner über Macher, Prüfer und Orchestrator bis ins Portfolio und zum Fremdtest. Jede Station zeigt echte Dateien aus diesem Ordner. Die nächste Station wird frei, wenn du den Check geschafft hast.",
+ "merksatz": "Ein System ist ein Ordner, den ein anderer verstehen kann – und ein Prüfer, der einen falschen Fall wirklich stoppt.",
+ "stationen": [
+  {
+   "titel": "Dein *Abteilungs-System*",
+   "worum": [
+    "Heute kommt alles aus Modul 1 zusammen: Ordner, Systemanweisung, Agenten, Skills und Werkzeuge.",
+    "Du baust ein System für eine Abteilung, das einen echten Vorgang erledigt und einen teuren Fehler verhindert.",
+    "Gebaut wird in OpenBot (oder Claude Code), übertragen mit Claude Code, angesehen im Portfolioprojekt der Lernplattform."
+   ],
+   "schaubild": [
+    {
+     "art": "mensch",
+     "titel": "Du",
+     "datei": "wege/LIESMICH.md",
+     "text": "Wählst Abteilung und Weg."
+    },
+    {
+     "art": "programm",
+     "titel": "OpenBot",
+     "datei": "system-vertrieb/README.md",
+     "text": "Hier baust du dein System."
+    },
+    {
+     "art": "werkzeug",
+     "titel": "Claude Code + MCP",
+     "datei": "portfolio/drei-saetze.md",
+     "text": "Überträgt den Ordner."
+    },
+    {
+     "art": "datei",
+     "titel": "Portfolioprojekt",
+     "datei": "portfolio/LIESMICH.md",
+     "text": "Zeigt Ordner, Agenten, Skills, Versionen."
+    }
+   ],
+   "alltag": "Wie ein Gesellenstück: Du baust es in der Werkstatt, bringst es zur Prüfung und zeigst dort, was es kann – und wo es einen Fehler verhindert.",
+   "dateien": [
+    "wege/LIESMICH.md",
+    "faelle/LIESMICH.md",
+    "portfolio/LIESMICH.md"
+   ],
+   "ohne": "Jeder hat einen Ordner auf dem eigenen Rechner. Niemand sieht, was drin ist, und keiner weiß, welcher Stand der neueste ist.",
+   "mit": "Das System liegt im Portfolio: Ordnerbaum, jede Datei lesbar, drei Versionen nebeneinander.",
+   "folien": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "check": {
+    "frage": "Wo baust du dein System, und wie kommt es in die Lernplattform?",
+    "optionen": [
+     "In der Lernplattform direkt, dort gibt es einen Editor.",
+     "In OpenBot oder Claude Code; hochgeladen wird mit Claude Code und dem FutureWay-MCP.",
+     "In OpenBot; OpenBot lädt es selbst hoch."
+    ],
+    "richtig": 1,
+    "erklaerung": "Gebaut wird im Projektordner. Übertragen geht nur mit Claude Code im selben Ordner – nicht direkt aus OpenBot."
+   },
+   "videos": [
+    {
+     "titel": "Claude Code richtig nutzen – Alles was du wissen musst (in 8 Minuten)",
+     "kanal": "Unfairer Vorteil | KI",
+     "url": "https://www.youtube.com/watch?v=ZuXoFP5t8x8",
+     "dauer": "10 Min",
+     "sprache": "de",
+     "warum": "Kurzer Überblick über Claude Code – das Werkzeug, mit dem du heute deinen Ordner überträgst."
+    }
+   ]
+  },
+  {
+   "titel": "Der *Ordner* ist das System",
+   "worum": [
+    "Ein System ist ein Ordner mit festen Dateien: README.md sagt Ziel, Vorgang und Ergebnis.",
+    "SYSTEM.md ist die Übersicht: alle Bausteine in einer Tabelle und der Ablauf bis zur Freigabe.",
+    "AGENTS.md ist die Systemanweisung – die Regeln für alle Agenten."
+   ],
+   "schaubild": [
+    {
+     "art": "datei",
+     "titel": "README.md",
+     "datei": "system-vertrieb/README.md",
+     "text": "Ziel, Vorgang, Ergebnis."
+    },
+    {
+     "art": "datei",
+     "titel": "SYSTEM.md",
+     "datei": "system-vertrieb/SYSTEM.md",
+     "text": "Bausteine und Ablauf."
+    },
+    {
+     "art": "regel",
+     "titel": "AGENTS.md",
+     "datei": "system-vertrieb/AGENTS.md",
+     "text": "Systemanweisung für alle."
+    },
+    {
+     "art": "regel",
+     "titel": "CLAUDE.md",
+     "datei": "system-vertrieb/CLAUDE.md",
+     "text": "Holt AGENTS.md in Claude Code dazu."
+    }
+   ],
+   "alltag": "Wie die Mappe zu einer Heizungsanlage: vorne das Deckblatt, dann der Schaltplan, dann die Betriebsanleitung. Wer die Anlage übernimmt, liest zuerst den Schaltplan.",
+   "dateien": [
+    "system-vertrieb/README.md",
+    "system-vertrieb/SYSTEM.md",
+    "system-vertrieb/AGENTS.md",
+    "vorlage-system/SYSTEM.md"
+   ],
+   "ohne": "Agenten und Regeln liegen verstreut. Wer das System ansieht, versteht nicht, wer was macht.",
+   "mit": "SYSTEM.md erklärt das ganze System auf einer Seite – in der Lernplattform liest man sie zuerst.",
+   "folien": [
+    4
+   ],
+   "check": {
+    "frage": "Welche Datei liest man in der Lernplattform zuerst, um dein System zu verstehen?",
+    "optionen": [
+     "SYSTEM.md",
+     "AGENTS.md",
+     "testprotokoll.md"
+    ],
+    "richtig": 0,
+    "erklaerung": "SYSTEM.md ist die Übersicht: Bausteine und Ablauf. AGENTS.md ist die Anweisung für die Agenten, nicht für Menschen."
+   },
+   "vertiefung": [
+    {
+     "titel": "OpenBot und *Claude Code*",
+     "text": "Die Folien zeigen OpenBot. Der Ordner ist in beiden gleich:",
+     "tabelle": {
+      "kopf": [
+       "Folie 4",
+       "Claude Code",
+       "Hier im Ordner"
+      ],
+      "zeilen": [
+       [
+        "AGENTS.md",
+        "CLAUDE.md mit der Zeile @AGENTS.md",
+        "system-vertrieb/CLAUDE.md"
+       ],
+       [
+        "agents/macher.md",
+        "Rollenbeschreibung; als Subagent in .claude/agents/",
+        ".claude/agents/pruef-agent.md (Tag 08)"
+       ],
+       [
+        "skills/pruefregel/SKILL.md",
+        "Skill; als /Befehl in .claude/skills/",
+        "system-vertrieb/skills/pruefregel/SKILL.md"
+       ],
+       [
+        "mcp/verbindungen.md",
+        "Werkzeuge und Rechte, dazu .mcp.json",
+        "teams/vertrieb/.mcp.json (Tag 08)"
+       ]
+      ]
+     }
+    }
+   ],
+   "videos": [
+    {
+     "titel": "CLAUDE.md, AGENTS.md, SKILL.md: Wohin mit deinen Regeln?",
+     "kanal": "Byteweise",
+     "url": "https://www.youtube.com/watch?v=wkBrrZkMZgk",
+     "dauer": "3 Min",
+     "sprache": "de",
+     "warum": "Erklärt, wer README.md, CLAUDE.md, AGENTS.md und SKILL.md liest – genau die Dateien deines Ordners."
+    }
+   ]
+  },
+  {
+   "titel": "*Macher* und Prüfer mit Skill",
+   "worum": [
+    "Der Macher schreibt den Entwurf, der Prüfer prüft ihn – das kennst du von Tag 08.",
+    "Neu: Die Regel, die den teuren Fehler stoppt, steht als Skill. Der Prüfer nutzt ihn bei jedem Entwurf.",
+    "Ein Skill, den der Prüfer nicht ausdrücklich nutzt, schützt nichts."
+   ],
+   "schaubild": [
+    {
+     "art": "datei",
+     "titel": "Anfrage + Belege",
+     "datei": "system-vertrieb/daten/belege.json",
+     "text": "P8: 12.000 €, Förderung nur beantragt."
+    },
+    {
+     "art": "agent",
+     "titel": "Macher",
+     "datei": "system-vertrieb/agents/macher.md",
+     "text": "Schreibt nur Belegtes."
+    },
+    {
+     "art": "agent",
+     "titel": "Prüfer",
+     "datei": "system-vertrieb/agents/pruefer.md",
+     "text": "ok oder gestoppt."
+    },
+    {
+     "art": "skill",
+     "titel": "Prüfregel",
+     "datei": "system-vertrieb/skills/pruefregel/SKILL.md",
+     "text": "Förderung nur mit Bescheid."
+    },
+    {
+     "art": "mensch",
+     "titel": "Vertriebsleitung",
+     "datei": "system-vertrieb/ergebnisse/entwurf-A-102.md",
+     "text": "Liest und entscheidet."
+    }
+   ],
+   "alltag": "Wie das Vier-Augen-Prinzip in der Buchhaltung – aber die zweite Person hat eine feste Checkliste in der Hand, nicht nur ein gutes Gefühl.",
+   "dateien": [
+    "system-vertrieb/agents/macher.md",
+    "system-vertrieb/agents/pruefer.md",
+    "system-vertrieb/skills/pruefregel/SKILL.md",
+    "faelle/vertrieb.md"
+   ],
+   "ohne": "Der Entwurf sagt „Förderung bewilligt“, weil es plausibel klingt. Die Kundin plant mit Geld, das es nicht gibt.",
+   "mit": "Der Prüfer findet keinen Bescheid zu P8 und stoppt: Regel 1. Im Entwurf steht „noch nicht entschieden“.",
+   "folien": [
+    4,
+    5,
+    6
+   ],
+   "check": {
+    "frage": "Der Skill pruefregel ist geschrieben, aber der Prüfer erwähnt ihn nirgends. Was folgt daraus?",
+    "optionen": [
+     "Nichts – Skills wirken automatisch für alle Agenten.",
+     "Der Prüfer prüft womöglich ohne die Regel; im Prüfer muss stehen, dass er den Skill nutzt.",
+     "Der Macher übernimmt die Prüfung."
+    ],
+    "richtig": 1,
+    "erklaerung": "Die Regel schützt nur, wenn der Prüfer sie anwendet. Darum steht in agents/pruefer.md: Wende jede Regel aus skills/pruefregel/SKILL.md an."
+   },
+   "videos": [
+    {
+     "titel": "Claude Skills einfach erklärt: Die meisten nutzen die beste Funktion nicht!",
+     "kanal": "Felicia Simon",
+     "url": "https://www.youtube.com/watch?v=xDC3euudZ5g",
+     "dauer": "12 Min",
+     "sprache": "de",
+     "warum": "Erklärt, was Skills sind und wie sie sich von Projekten und Anweisungen unterscheiden."
+    }
+   ]
+  },
+  {
+   "titel": "Der *Orchestrator*",
+   "worum": [
+    "Auf dem Fortgeschrittenen- und dem freien Weg steuert ein Orchestrator mehrere Vorgänge.",
+    "Er verteilt an mindestens drei Agenten, zwei Skills sichern die Regeln, und an kritischen Stellen entscheidet ein Mensch.",
+    "Den Chef kennst du von Tag 09: deine Sitzung mit dem Skill bericht-chef."
+   ],
+   "schaubild": [
+    {
+     "art": "skill",
+     "titel": "Orchestrator",
+     "datei": ".claude/skills/bericht-chef/SKILL.md",
+     "text": "Verteilt und führt zusammen (Tag 09)."
+    },
+    {
+     "art": "agent",
+     "titel": "Helfer",
+     "datei": ".claude/agents/service-zahlen.md",
+     "text": "Eine Aufgabe je Agent."
+    },
+    {
+     "art": "regel",
+     "titel": "Feldliste",
+     "datei": "feldliste-helfer.md",
+     "text": "Ausgabe des einen = Eingabe des nächsten."
+    },
+    {
+     "art": "mensch",
+     "titel": "Du",
+     "datei": "wege/fortgeschrittene.md",
+     "text": "Entscheidest beim Zielkonflikt."
+    }
+   ],
+   "alltag": "Wie die Disposition im Kundendienst: Sie verteilt die Aufträge an die Monteure, sammelt die Rückmeldungen und ruft den Meister, wenn zwei Termine kollidieren.",
+   "dateien": [
+    "wege/fortgeschrittene.md",
+    "wege/frei.md",
+    ".claude/skills/bericht-chef/SKILL.md",
+    "feldliste-helfer.md"
+   ],
+   "ohne": "Ein einziger Agent macht alles. Bei einem Fehler weiß niemand, in welchem Schritt er passiert ist.",
+   "mit": "Jeder Agent hat einen Schritt, die Übergaben sind festgelegt, und der Mensch entscheidet beim Zielkonflikt.",
+   "folien": [
+    5
+   ],
+   "check": {
+    "frage": "Was ist eine echte Übergabe zwischen zwei Agenten?",
+    "optionen": [
+     "Beide Agenten lesen dieselbe Anfrage und schreiben je einen eigenen Entwurf.",
+     "Der Orchestrator schreibt alles selbst und fragt die Agenten nur um Rat.",
+     "Die Ausgabe des einen Agenten ist die Eingabe des nächsten."
+    ],
+    "richtig": 2,
+    "erklaerung": "Übergabe heißt: Was Agent A liefert, ist genau das, womit Agent B weiterarbeitet – nach einer Feldliste."
+   },
+   "videos": [
+    {
+     "titel": "Claude Code Sub-Agents erklärt – Mit Claude ein Team bauen",
+     "kanal": "Moritz Brandes",
+     "url": "https://www.youtube.com/watch?v=8ex-HOTYOmM",
+     "dauer": "18 Min",
+     "sprache": "de",
+     "warum": "Zeigt, wie Subagents als Helfer entstehen – deine Sitzung ist dabei der Orchestrator."
+    },
+    {
+     "titel": "Multi Agent Systems Explained: How AI Agents & LLMs Work Together",
+     "kanal": "IBM Technology",
+     "url": "https://www.youtube.com/watch?v=sWH0T4Zez6I",
+     "dauer": "8 Min",
+     "sprache": "en",
+     "warum": "Kurz am Whiteboard: wie mehrere Agenten zusammenarbeiten und wer sie koordiniert."
+    }
+   ]
+  },
+  {
+   "titel": "Ins *Portfolio*: verbinden und hochladen",
+   "worum": [
+    "Einmal pro Rechner verbindest du Claude Code mit der Lernplattform: Befehl kopieren, im Projektordner einfügen, anmelden.",
+    "Dann reichen drei Sätze: hochladen, als neue Version hochladen, zurückholen.",
+    "Drei Versionen zeigen deinen Fortschritt: Plan, erste Lösung, verbessert."
+   ],
+   "schaubild": [
+    {
+     "art": "mensch",
+     "titel": "Du",
+     "datei": "portfolio/verbinden.md",
+     "text": "Einmal verbinden."
+    },
+    {
+     "art": "werkzeug",
+     "titel": "FutureWay-MCP",
+     "datei": "portfolio/drei-saetze.md",
+     "text": "„Lade dieses Projekt …“"
+    },
+    {
+     "art": "datei",
+     "titel": "Vorschau",
+     "datei": "portfolio/was-hochgeht.md",
+     "text": "Ordnerbaum und Ausgeschlossenes."
+    },
+    {
+     "art": "mensch",
+     "titel": "Dein Ja",
+     "datei": "system-vertrieb/verbesserungen.md",
+     "text": "Erst dann geht es hoch."
+    }
+   ],
+   "alltag": "Wie ein Bauantrag mit Nachträgen: Der erste Antrag bekommt eine Nummer, jede Änderung läuft unter derselben Nummer weiter – sonst liegen beim Amt zwei Akten.",
+   "dateien": [
+    "portfolio/verbinden.md",
+    "portfolio/drei-saetze.md",
+    "portfolio/wenn-es-klemmt.md"
+   ],
+   "ohne": "Du sagst nur „Lade dieses Projekt hoch“ – und hast am Ende drei getrennte Projekte statt drei Versionen.",
+   "mit": "Ab Version 2 sagst du „als neue Version von ‚TITEL‘“. Alle Stände liegen in einem Projekt.",
+   "folien": [
+    7,
+    8,
+    9,
+    11
+   ],
+   "check": {
+    "frage": "Du willst Version 2 hochladen. Was sagst du in Claude Code?",
+    "optionen": [
+     "Lade dieses Projekt in mein FutureWay-Portfolio.",
+     "Hol mein Projekt ‚TITEL‘ aus meinem FutureWay-Portfolio in diesen Ordner.",
+     "Lade dieses Projekt als neue Version von ‚TITEL‘ in mein FutureWay-Portfolio."
+    ],
+    "richtig": 2,
+    "erklaerung": "Ohne „als neue Version von ‚TITEL‘“ entsteht ein zweites Projekt. Satz 3 holt zurück, er lädt nicht hoch."
+   },
+   "videos": [
+    {
+     "titel": "MCP Server Deutsch: Claude Code MCP Server Setup unter Windows (Tutorial)",
+     "kanal": "KIwi – KI einfach erklärt",
+     "url": "https://www.youtube.com/watch?v=iB47fognJcM",
+     "dauer": "12 Min",
+     "sprache": "de",
+     "warum": "Schritt für Schritt: einen MCP-Server an Claude Code anschließen – dazu ein Test mit manipulierter Werkzeugbeschreibung."
+    },
+    {
+     "titel": "Claude Code MCP-Server verbunden? So prüfst du es wirklich",
+     "kanal": "Shelly Claude Setup",
+     "url": "https://www.youtube.com/watch?v=3K0YA1BVgk4",
+     "dauer": "1 Min",
+     "sprache": "de",
+     "warum": "Zeigt, warum erst /mcp in der Sitzung beweist, dass die Verbindung steht."
+    }
+   ]
+  },
+  {
+   "titel": "Testen, *Fremdtest*, freigeben",
+   "worum": [
+    "Fertig ist dein System, wenn der Prüfer einen absichtlich falschen Fall stoppt.",
+    "Im Fremdtest prüft eine andere Person dein System mit einem Fall, den du nicht kennst. Was durchrutscht, wird zur besseren Regel.",
+    "Hoch gehen nur Textdateien mit erfundenen Daten. Keine Schlüssel, nichts gesendet – freigeben tut ein Mensch."
+   ],
+   "schaubild": [
+    {
+     "art": "datei",
+     "titel": "Falscher Fall",
+     "datei": "system-vertrieb/ergebnisse/entwurf-A-103.md",
+     "text": "Behauptet eine Förderung."
+    },
+    {
+     "art": "agent",
+     "titel": "Prüfer",
+     "datei": "system-vertrieb/agents/pruefer.md",
+     "text": "Stoppt: Regel 1."
+    },
+    {
+     "art": "datei",
+     "titel": "Testprotokoll",
+     "datei": "system-vertrieb/testprotokoll.md",
+     "text": "Jeder Lauf, auch der Fremdtest."
+    },
+    {
+     "art": "regel",
+     "titel": "Verbesserung",
+     "datei": "system-vertrieb/verbesserungen.md",
+     "text": "Bescheid muss zur selben Nummer gehören."
+    },
+    {
+     "art": "regel",
+     "titel": "Abgabe",
+     "datei": "pruefliste-abgabe.md",
+     "text": "Fertig, wenn …"
+    }
+   ],
+   "alltag": "Wie die Abnahme einer Heizung: Der Monteur prüft selbst, aber erst der Schornsteinfeger findet, was ihm nicht aufgefallen ist.",
+   "dateien": [
+    "system-vertrieb/testprotokoll.md",
+    "system-vertrieb/verbesserungen.md",
+    "pruefliste-abgabe.md",
+    "portfolio/was-hochgeht.md",
+    "vorstellung.md"
+   ],
+   "ohne": "Du testest nur gute Fälle. Alles läuft durch – bis zum ersten echten Fehler.",
+   "mit": "Ein absichtlich falscher Fall und ein Fremdtest zeigen, dass der Prüfer wirklich stoppt. Die Lücke wird Version 3.",
+   "folien": [
+    6,
+    10,
+    13
+   ],
+   "check": {
+    "frage": "Im Fremdtest geht ein Entwurf mit einem Bescheid durch, der zu einem anderen Angebot gehört. Was tust du?",
+    "optionen": [
+     "Die Regel im Skill schärfen: Bescheid zur selben Angebotsnummer – und als Version 3 hochladen.",
+     "Den Fall aus dem Testprotokoll streichen, er war unfair.",
+     "Dem Macher sagen, er soll vorsichtiger sein."
+    ],
+    "richtig": 0,
+    "erklaerung": "Der Fremdtest hat eine Lücke gefunden. Die Regel wird genauer, das Protokoll hält es fest, verbesserungen.md erklärt es."
+   },
+   "videos": [
+    {
+     "titel": "Agentic AI erklärt: Der Agent als Copilot und der Human-in-the-Loop",
+     "kanal": "EVACO GmbH",
+     "url": "https://www.youtube.com/watch?v=nJRtI5ppbn0",
+     "dauer": "6 Min",
+     "sprache": "de",
+     "warum": "Warum am Ende ein Mensch entscheidet – das letzte Glied jedes Systems heute."
+    },
+    {
+     "titel": "KI-Agenten: Was du ihnen niemals überlassen darfst",
+     "kanal": "Kris | KI-Agenten",
+     "url": "https://www.youtube.com/watch?v=qkKKdbj3qhk",
+     "dauer": "8 Min",
+     "sprache": "de",
+     "warum": "Welche Schritte beim Menschen bleiben – wie Senden und Freigeben in deinem System."
+    }
+   ]
+  }
+ ]
+}

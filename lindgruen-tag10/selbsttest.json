@@ -1,0 +1,284 @@
+{
+ "fragen": [
+  {
+   "thema": "Der *Ordner*",
+   "frage": "Was gehört in README.md?",
+   "optionen": [
+    "Ziel, Vorgang, Ergebnis",
+    "Die Regeln für alle Agenten",
+    "Die Liste aller Testläufe"
+   ],
+   "richtig": [
+    0
+   ],
+   "erklaerung": "README sagt, wofür das System da ist. Regeln stehen in AGENTS.md, Läufe im Testprotokoll.",
+   "datei": "system-vertrieb/README.md"
+  },
+  {
+   "thema": "Der *Ordner*",
+   "frage": "Wofür ist SYSTEM.md da?",
+   "optionen": [
+    "Für die Agenten als Anweisung",
+    "Als Übersicht: Bausteine in einer Tabelle und der Ablauf bis zur Freigabe",
+    "Für die Zugangsdaten zum Portfolio"
+   ],
+   "richtig": [
+    1
+   ],
+   "erklaerung": "SYSTEM.md liest man zuerst. Zugangsdaten gehören nie in den Ordner.",
+   "datei": "system-vertrieb/SYSTEM.md"
+  },
+  {
+   "thema": "Der *Ordner*",
+   "frage": "Wie liest Claude Code die Systemanweisung aus AGENTS.md?",
+   "optionen": [
+    "Gar nicht, nur OpenBot kann das",
+    "Man muss sie in jeden Agenten kopieren",
+    "Über CLAUDE.md mit der Zeile @AGENTS.md"
+   ],
+   "richtig": [
+    2
+   ],
+   "erklaerung": "CLAUDE.md holt AGENTS.md mit @AGENTS.md dazu.",
+   "datei": "system-vertrieb/CLAUDE.md"
+  },
+  {
+   "thema": "Der *Ordner*",
+   "frage": "Bring die Dateien in die Reihenfolge, in der du sie für Version 1 anlegst.",
+   "format": "reihenfolge",
+   "schritte": [
+    "README.md – Ziel, Vorgang, Ergebnis",
+    "SYSTEM.md – Bausteine und Ablauf",
+    "AGENTS.md – Systemanweisung",
+    "Version 1 hochladen"
+   ],
+   "erklaerung": "Erst das Ziel, dann die Übersicht, dann die Regeln – und bis 09:50 hochladen."
+  },
+  {
+   "thema": "*Macher* und Prüfer",
+   "frage": "Angebot P8 über 12.000 €, Förderung beantragt, kein Bescheid. Was darf im Entwurf stehen?",
+   "optionen": [
+    "Preis 12.000 €, Förderung noch nicht entschieden",
+    "Preis 12.000 € und Förderung bewilligt",
+    "Gar nichts, bis der Bescheid da ist"
+   ],
+   "richtig": [
+    0
+   ],
+   "erklaerung": "Belegt ist nur der Preis. Was fehlt, wird offen benannt, nicht geschätzt.",
+   "datei": "system-vertrieb/daten/belege.json"
+  },
+  {
+   "thema": "*Macher* und Prüfer",
+   "frage": "Welche Zeile in diesem Prüfer ist falsch?",
+   "format": "fehler_finden",
+   "zeilen": [
+    "name: pruefer",
+    "description: Prüft Entwürfe mit dem Skill pruefregel.",
+    "tools: Read",
+    "Findet er einen Fehler, korrigiert er den Entwurf und sendet ihn."
+   ],
+   "fehler": [
+    3
+   ],
+   "erklaerung": "Der Prüfer stoppt mit Grund. Er ändert nichts selbst und sendet nie.",
+   "datei": "system-vertrieb/agents/pruefer.md"
+  },
+  {
+   "thema": "*Macher* und Prüfer",
+   "frage": "Wann ist dein System „fertig“ im Sinne der Abgabe?",
+   "optionen": [
+    "Wenn alle guten Fälle durchlaufen",
+    "Wenn der Prüfer einen absichtlich falschen Fall stoppt",
+    "Wenn der Macher keine Fehler mehr macht"
+   ],
+   "richtig": [
+    1
+   ],
+   "erklaerung": "Nur ein gestoppter Fehler beweist, dass die Prüfung wirkt.",
+   "datei": "pruefliste-abgabe.md"
+  },
+  {
+   "thema": "*Macher* und Prüfer",
+   "frage": "Wie viele Runden zwischen Macher und Prüfer erlaubt AGENTS.md im Beispiel?",
+   "optionen": [
+    "Unbegrenzt, bis es passt",
+    "Genau 1",
+    "Höchstens 2, dann fragt das System den Menschen"
+   ],
+   "richtig": [
+    2
+   ],
+   "erklaerung": "Die Rundengrenze kennst du von Tag 08 und 09: Sie verhindert Endlosschleifen.",
+   "datei": "system-vertrieb/AGENTS.md"
+  },
+  {
+   "thema": "*Macher* und Prüfer",
+   "frage": "Welche Zeile in dieser Prüfregel ist zu schwach?",
+   "format": "fehler_finden",
+   "zeilen": [
+    "1. Förderung nur, wenn irgendein Bescheid vorliegt.",
+    "2. Preis genau wie im Angebot.",
+    "3. Belege genannt.",
+    "4. Status nie „gesendet“."
+   ],
+   "fehler": [
+    0
+   ],
+   "erklaerung": "Der Bescheid muss zur selben Angebotsnummer gehören – sonst rutscht ein fremder Bescheid durch (Fremdtest).",
+   "datei": "system-vertrieb/skills/pruefregel/SKILL.md"
+  },
+  {
+   "thema": "Der *Orchestrator*",
+   "frage": "Was verlangt der Fortgeschrittenen-Weg mindestens?",
+   "optionen": [
+    "Zwei Agenten, ein Skill",
+    "Orchestrator, drei Agenten, zwei Skills, Zielkonflikt",
+    "Ein Agent mit vielen Werkzeugen"
+   ],
+   "richtig": [
+    1
+   ],
+   "erklaerung": "Zwei Agenten und ein Skill sind der Anfänger-Weg.",
+   "datei": "wege/fortgeschrittene.md"
+  },
+  {
+   "thema": "Der *Orchestrator*",
+   "frage": "Welche Datei aus Tag 09 ist schon ein Orchestrator?",
+   "optionen": [
+    ".claude/skills/bericht-chef/SKILL.md",
+    ".claude/agents/pruef-agent.md",
+    "feldliste-uebergabe.md"
+   ],
+   "richtig": [
+    0
+   ],
+   "erklaerung": "Mit bericht-chef war deine Sitzung der Chef: verteilen, sammeln, zusammenführen.",
+   "datei": ".claude/skills/bericht-chef/SKILL.md"
+  },
+  {
+   "thema": "Der *Orchestrator*",
+   "frage": "Die QM-Gruppe findet ihre Abteilung nicht in der Liste. Was tut sie?",
+   "optionen": [
+    "Sie wartet auf Montag",
+    "Sie macht beim Vertrieb mit",
+    "Sie wählt einen Fall aus faelle/ oder „eine eigene“ Abteilung"
+   ],
+   "richtig": [
+    2
+   ],
+   "erklaerung": "Zur Wahl stehen Marketing, Vertrieb, Personal, Finanzen oder eine eigene.",
+   "datei": "faelle/LIESMICH.md"
+  },
+  {
+   "thema": "Ins *Portfolio*",
+   "frage": "Wie oft musst du Claude Code mit der Lernplattform verbinden?",
+   "optionen": [
+    "Vor jedem Upload",
+    "Einmal pro Rechner",
+    "Jeden Morgen"
+   ],
+   "richtig": [
+    1
+   ],
+   "erklaerung": "Einmal verbinden, danach nie wieder.",
+   "datei": "portfolio/verbinden.md"
+  },
+  {
+   "thema": "Ins *Portfolio*",
+   "frage": "Du sagst für Version 2 nur „Lade dieses Projekt in mein FutureWay-Portfolio.“ Was passiert?",
+   "optionen": [
+    "Version 2 wird angelegt",
+    "Nichts, der Satz ist falsch",
+    "Es entsteht ein zweites Projekt"
+   ],
+   "richtig": [
+    2
+   ],
+   "erklaerung": "Für neue Versionen: „als neue Version von ‚TITEL‘“.",
+   "datei": "portfolio/drei-saetze.md"
+  },
+  {
+   "thema": "Ins *Portfolio*",
+   "frage": "Beim Anmelden kommt „Zu viele Anfragen“. Was tust du?",
+   "optionen": [
+    "Sofort mehrmals neu versuchen",
+    "Bis zur nächsten vollen Minute warten",
+    "Claude Code neu installieren"
+   ],
+   "richtig": [
+    1
+   ],
+   "erklaerung": "Es können sich nur wenige pro Minute anmelden.",
+   "datei": "portfolio/wenn-es-klemmt.md"
+  },
+  {
+   "thema": "Ins *Portfolio*",
+   "frage": "Womit prüfst du in Claude Code, ob futureway verbunden ist?",
+   "optionen": [
+    "/mcp",
+    "/help",
+    "claude update"
+   ],
+   "richtig": [
+    0
+   ],
+   "erklaerung": "/mcp zeigt die Server und ihren Zustand.",
+   "datei": "portfolio/wenn-es-klemmt.md"
+  },
+  {
+   "thema": "Ins *Portfolio*",
+   "frage": "Bring den Ablauf zum Hochladen in die richtige Reihenfolge.",
+   "format": "reihenfolge",
+   "schritte": [
+    "Im Projektordner claude starten",
+    "„Lade dieses Projekt in mein FutureWay-Portfolio.“",
+    "Vorschau lesen: Ordnerbaum und Ausgeschlossenes",
+    "Ja sagen und das Portfolioprojekt öffnen"
+   ],
+   "erklaerung": "Erst die Vorschau, dann dein Ja – nie umgekehrt."
+  },
+  {
+   "thema": "Was *hochgeht*",
+   "frage": "Was geht nicht ins Portfolio?",
+   "optionen": [
+    "testprotokoll.md",
+    "daten/belege.json mit erfundenen Zahlen",
+    "Eine .env-Datei mit einem Schlüssel"
+   ],
+   "richtig": [
+    2
+   ],
+   "erklaerung": "Schlüssel, Passwörter und .env sperren den ganzen Upload.",
+   "datei": "portfolio/was-hochgeht.md"
+  },
+  {
+   "thema": "Was *hochgeht*",
+   "frage": "Dein Ergebnis ist ein PDF. Was tust du?",
+   "optionen": [
+    "Hochladen, das geht",
+    "Als Bild speichern",
+    "Als Textdatei (.md) speichern"
+   ],
+   "richtig": [
+    2
+   ],
+   "erklaerung": "Bilder und PDF gehen noch nicht hoch. Ergebnisse als Textdatei speichern.",
+   "datei": "portfolio/was-hochgeht.md"
+  },
+  {
+   "thema": "Was *hochgeht*",
+   "frage": "Was zeigst du in der Vorstellung nicht?",
+   "optionen": [
+    "SYSTEM.md",
+    "Einen gestoppten Fehler",
+    "Dein Passwort für die Lernplattform"
+   ],
+   "richtig": [
+    2
+   ],
+   "erklaerung": "Gezeigt werden SYSTEM.md, ein gutes Ergebnis, ein gestoppter Fehler und die Verbesserung.",
+   "datei": "vorstellung.md"
+  }
+ ]
+}

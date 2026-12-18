@@ -1,0 +1,50 @@
+{
+  "hinweis": "Startordner: Die Agenten, Skills und Arbeitsdateien von Tag 08 und 09 liegen aktiv im Ordner. Dazu die Fälle (faelle/), die Ordner-Vorlage (vorlage-system/), die drei Wege (wege/), die Portfolio-Anleitung (portfolio/) und vom Mustersystem system-vertrieb/ README, Daten und CLAUDE.md. Systemanweisung, SYSTEM.md, Agenten, Skill, Werkzeuge, Ergebnisse, Testprotokoll und Verbesserungen baust du heute selbst – am Abend sieht dein Ordner aus wie die Lösung.",
+  "bauen": [
+    {
+      "pfad": "system-vertrieb/SYSTEM.md",
+      "wann": "Version 1 bis 09:50 (Folie 4, 12)"
+    },
+    {
+      "pfad": "system-vertrieb/AGENTS.md",
+      "wann": "Version 1: Systemanweisung (Folie 4)"
+    },
+    {
+      "pfad": "system-vertrieb/agents/",
+      "wann": "Version 2: Macher und Prüfer (Folie 4, 5)"
+    },
+    {
+      "pfad": "system-vertrieb/skills/",
+      "wann": "Version 2: Prüfregel als Skill (Folie 4, 6)"
+    },
+    {
+      "pfad": "system-vertrieb/mcp/",
+      "wann": "Version 2: Werkzeuge und Rechte (Folie 4)"
+    },
+    {
+      "pfad": "system-vertrieb/ergebnisse/",
+      "wann": "Version 2: Entwürfe, einer gestoppt (Folie 6)"
+    },
+    {
+      "pfad": "system-vertrieb/testprotokoll.md",
+      "wann": "Version 2 und 3: Testläufe und Fremdtest (Folie 6)"
+    },
+    {
+      "pfad": "system-vertrieb/verbesserungen.md",
+      "wann": "Version 3: verbessert nach dem Fremdtest (Folie 6, 13)"
+    }
+  ],
+  "ziel": [
+    "system-vertrieb/AGENTS.md",
+    "system-vertrieb/SYSTEM.md",
+    "system-vertrieb/agents/macher.md",
+    "system-vertrieb/agents/pruefer.md",
+    "system-vertrieb/ergebnisse/entwurf-A-101.md",
+    "system-vertrieb/ergebnisse/entwurf-A-102.md",
+    "system-vertrieb/ergebnisse/entwurf-A-103.md",
+    "system-vertrieb/mcp/verbindungen.md",
+    "system-vertrieb/skills/pruefregel/SKILL.md",
+    "system-vertrieb/testprotokoll.md",
+    "system-vertrieb/verbesserungen.md"
+  ]
+}

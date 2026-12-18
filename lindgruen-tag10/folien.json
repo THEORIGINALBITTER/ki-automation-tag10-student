@@ -1,0 +1,228 @@
+[
+ {
+  "nr": 1,
+  "typ": "titel",
+  "daten": {
+   "titel": "Dein *Abteilungs-System*",
+   "zeile": "Modul 1 · Tag 10 · Projekttag",
+   "visualisierung": {
+    "form": "raster",
+    "muster": "titel",
+    "symbole": [
+     "openbot",
+     "claude_code",
+     "futureway_ai"
+    ]
+   }
+  }
+ },
+ {
+  "nr": 2,
+  "typ": "fluss",
+  "daten": {
+   "titel": "Bauen, übertragen, sehen",
+   "karten": [
+    {
+     "text": "Hier baust du dein System.",
+     "titel": "OpenBot",
+     "symbol": "openbot"
+    },
+    {
+     "text": "Überträgt deinen Ordner in die Lernplattform.",
+     "titel": "Claude Code + MCP",
+     "symbol": "claude_code"
+    },
+    {
+     "text": "Zeigt Ordner, Agenten, Skills und Versionen.",
+     "titel": "Lernplattform",
+     "symbol": "lernen"
+    }
+   ]
+  }
+ },
+ {
+  "nr": 3,
+  "typ": "zeitleiste",
+  "daten": {
+   "titel": "Tagesablauf",
+   "karten": [
+    {
+     "text": "Aufgabe und Weg in die Lernplattform",
+     "titel": "09:00"
+    },
+    {
+     "text": "Ordner anlegen, verbinden, Version 1 bis 09:50",
+     "titel": "09:20"
+    },
+    {
+     "text": "Version 2: dein System läuft",
+     "titel": "11:45"
+    },
+    {
+     "text": "Ändern, Fremdtest, zurückholen",
+     "titel": "13:00"
+    },
+    {
+     "text": "Version 3: verbessert",
+     "titel": "14:25"
+    },
+    {
+     "text": "Vorstellung, je 5 Minuten",
+     "titel": "14:35"
+    }
+   ]
+  }
+ },
+ {
+  "nr": 4,
+  "typ": "code",
+  "daten": {
+   "code": "system-vertrieb/\n├── README.md          Ziel, Vorgang, Ergebnis\n├── SYSTEM.md          Bausteine und Ablauf\n├── AGENTS.md          Systemanweisung\n├── agents/\n│   ├── macher.md\n│   └── pruefer.md\n├── skills/\n│   └── pruefregel/SKILL.md\n├── mcp/verbindungen.md Werkzeuge und Rechte\n├── daten/             erfundene Fälle\n├── ergebnisse/\n├── testprotokoll.md\n└── verbesserungen.md",
+   "titel": "Dein Ordner",
+   "sprache": "text"
+  }
+ },
+ {
+  "nr": 5,
+  "typ": "aufzaehlung",
+  "daten": {
+   "titel": "Drei Wege",
+   "punkte": [
+    "Du wählst eine Abteilung: Marketing, Vertrieb, Personal, Finanzen oder eine eigene.",
+    "Anfänger: fertiger Fall und Ordner zum Kopieren, zwei Agenten, ein Skill.",
+    "Fortgeschrittene: Orchestrator, drei Agenten, zwei Skills, Zielkonflikt.",
+    "Frei: eigener Vorgang mit echtem Nutzen, Mindestvorgaben wie Fortgeschrittene.",
+    "Alle Daten sind erfunden. Du sendest nichts."
+   ],
+   "symbol": "ziel"
+  }
+ },
+ {
+  "nr": 6,
+  "typ": "aufzaehlung",
+  "daten": {
+   "titel": "Fertig, wenn",
+   "punkte": [
+    "Dein Ordner ist vollständig und SYSTEM.md erklärt dein System.",
+    "Ein Prüfer stoppt einen absichtlich falschen Fall.",
+    "Nach dem Fremdtest hast du eine Regel verbessert.",
+    "Drei Versionen liegen in deinem Portfolioprojekt.",
+    "Keine Schlüssel, keine echten Daten, nichts gesendet."
+   ],
+   "symbol": "checkliste"
+  }
+ },
+ {
+  "nr": 7,
+  "typ": "fluss",
+  "daten": {
+   "titel": "Live-Vorführung",
+   "karten": [
+    {
+     "text": "Seite in der Lernplattform öffnen",
+     "titel": "Mit Claude verbinden",
+     "symbol": "lernen"
+    },
+    {
+     "text": "Im Terminal im Projektordner einfügen",
+     "titel": "Befehl kopieren",
+     "symbol": "code"
+    },
+    {
+     "text": "Dann auf „Verbinden“ klicken",
+     "titel": "Anmelden",
+     "symbol": "schloss"
+    },
+    {
+     "text": "Einmal pro Rechner, danach nie wieder",
+     "titel": "Fertig",
+     "symbol": "erledigt"
+    }
+   ]
+  }
+ },
+ {
+  "nr": 8,
+  "typ": "code",
+  "daten": {
+   "code": "Im Projektordner „claude“ starten, dann:\n\n1  Lade dieses Projekt in mein FutureWay-Portfolio.\n\n2  Lade dieses Projekt als neue Version von ‚TITEL‘\n   in mein FutureWay-Portfolio.\n\n3  Hol mein Projekt ‚TITEL‘ aus meinem\n   FutureWay-Portfolio in diesen Ordner.",
+   "titel": "Drei Sätze",
+   "sprache": "text"
+  }
+ },
+ {
+  "nr": 9,
+  "typ": "abfrage",
+  "daten": {
+   "abfrage": {
+    "frage": "Wie sicher bist du beim *Verbinden* und Hochladen?",
+    "rolle": "erklaerer",
+    "format": "ampel"
+   }
+  }
+ },
+ {
+  "nr": 10,
+  "typ": "zwei_spalten",
+  "daten": {
+   "links": [
+    "Textdateien wie .md, .csv, .json, .py",
+    "Erfundene Daten und Fälle",
+    "Bis 1 MB je Version"
+   ],
+   "titel": "Was hochgeht",
+   "rechts": [
+    "Schlüssel, Passwörter und .env-Dateien",
+    "Echte Namen, Mails oder Firmendaten",
+    "Bilder und PDF, das kommt später"
+   ],
+   "links_titel": "Geht",
+   "links_symbol": "dokument",
+   "rechts_titel": "Geht nicht",
+   "rechts_symbol": "sicherheit"
+  }
+ },
+ {
+  "nr": 11,
+  "typ": "aufzaehlung",
+  "daten": {
+   "titel": "Wenn es klemmt",
+   "punkte": [
+    "„Zu viele Anfragen“: Warte bis zur nächsten vollen Minute.",
+    "Befehl unbekannt: „claude update“, neues Terminal, noch einmal anmelden.",
+    "Browser öffnet nicht: „claude mcp login futureway --no-browser“.",
+    "Dann: „claude“ starten, „/mcp“ eingeben, futureway wählen.",
+    "Klappt nichts: In OpenBot weiterbauen und später hochladen."
+   ],
+   "symbol": "idee"
+  }
+ },
+ {
+  "nr": 12,
+  "typ": "uebung",
+  "daten": {
+   "dauer": "bis 14:25",
+   "titel": "Praxis",
+   "auftrag": [
+    "Wähle Abteilung und Weg in der Lernplattform.",
+    "Leg deinen Ordner in OpenBot an.",
+    "Verbinde dich, wenn deine Gruppe dran ist.",
+    "Lade Version 1 bis 09:50 hoch."
+   ]
+  }
+ },
+ {
+  "nr": 13,
+  "typ": "aufzaehlung",
+  "daten": {
+   "titel": "Vorstellung",
+   "punkte": [
+    "Öffne dein Portfolioprojekt und zeig SYSTEM.md.",
+    "Zeig ein gutes Ergebnis deines Systems.",
+    "Zeig einen Fehler, den dein Prüfer stoppt.",
+    "Zeig, was sich von Version 1 bis 3 verbessert hat."
+   ],
+   "symbol": "team"
+  }
+ }
+]

@@ -1,0 +1,26 @@
+Tag 10 - Projekttag: Dein Abteilungs-System
+
+So startest du:
+
+1. ZIP zuerst entpacken.
+   Windows: Rechtsklick auf die ZIP, dann "Alle extrahieren".
+   Mac: Doppelklick auf die ZIP.
+2. Den Ordner "lindgruen-tag10" öffnen.
+3. Doppelklick auf index.html. Das Dashboard öffnet sich im Browser.
+
+Oben auf der Seite gibt es diese Ansichten:
+- Tag auf einen Blick: Agenda, Tagesablauf, Übungen
+- Folien: alle Folien des Tages
+- Lernpfad: vom Ordner bis ins Portfolio, Schritt für Schritt
+- Praxis: Arbeitsblätter für deinen Weg und die Vorstellung
+- Portfolio: verbinden, hochladen, was hochgeht, wenn es klemmt
+- Vom Vortag: Orchestrierung und Kosten von Tag 09
+- Selbsttest: die Abfragen aus dem Unterricht
+- Heute gelernt
+- Ordnersystem: wo was liegt
+
+Dashboard neu bauen (nur nötig, wenn du Dateien änderst, braucht Python 3):
+Windows: Doppelklick auf start-windows.bat
+Mac:     Doppelklick auf start-mac.command
+
+Alle Firmen, Personen und Daten sind erfunden.

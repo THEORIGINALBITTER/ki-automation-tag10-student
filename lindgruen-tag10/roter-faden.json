@@ -1,0 +1,71 @@
+{
+  "vortag": "09",
+  "vortag_thema": "Orchestrierung und Swarms: Ein Chef-Agent verteilt an Helfer, führt zusammen, schreibt Protokoll und hält vor deiner Freigabe an; ein Schritt läuft als Schwarm.",
+  "heute": "Projekttag: Alles aus Modul 1 kommt in ein eigenes Abteilungs-System – ein Ordner mit Systemanweisung, Agenten, Skill und Werkzeugen, getestet, verbessert und in drei Versionen im Portfolio.",
+  "morgen": "Nach der Weihnachtspause geht Modul 1 weiter (Thema von Tag 11 noch offen).",
+  "kette": [
+    {
+      "tag": "07",
+      "baustein": "Recherche prüfen, MCP-Werkzeuge, Rechte lesen/schreiben"
+    },
+    {
+      "tag": "08",
+      "baustein": "Team: Eingang, Macher, Prüfer – Steckbrief, Übergabe, du gibst frei"
+    },
+    {
+      "tag": "09",
+      "baustein": "Chef-Agent steuert das Team, Schwarm, Kosten und Abbruchregeln"
+    },
+    {
+      "tag": "10",
+      "baustein": "Projekttag: dein Abteilungs-System, getestet und im Portfolio"
+    },
+    {
+      "tag": "11",
+      "baustein": "nach der Pause – Thema noch offen"
+    }
+  ],
+  "bruecken": [
+    {
+      "datei": ".claude/skills/macher-pruefer/SKILL.md",
+      "gestern": "Das Team von Tag 08 lief als Kette: Eingang → Macher → Prüfer, höchstens drei Runden.",
+      "heute": "Genau das ist der Anfänger-Weg: system-vertrieb/agents/macher.md und system-vertrieb/agents/pruefer.md – jetzt mit eigener Prüfregel als Skill."
+    },
+    {
+      "datei": ".claude/agents/pruef-agent.md",
+      "gestern": "Prüf-Agent mit ok und maengel gegen pruefliste.md.",
+      "heute": "Der Prüfer deines Systems prüft mit system-vertrieb/skills/pruefregel/SKILL.md und muss einen absichtlich falschen Fall stoppen."
+    },
+    {
+      "datei": ".claude/skills/bericht-chef/SKILL.md",
+      "gestern": "Deine Sitzung war der Chef: verteilt an zwei Helfer, führt zusammen, hält vor der Freigabe an.",
+      "heute": "Das ist der Orchestrator für den Fortgeschrittenen-Weg (wege/fortgeschrittene.md): verteilt an drei Agenten."
+    },
+    {
+      "datei": "feldliste-helfer.md",
+      "gestern": "Alle Helfer antworten dem Chef mit denselben Feldern.",
+      "heute": "Im Fortgeschrittenen-Weg übergibt jeder Agent nach einer Feldliste – Ausgabe des einen ist Eingabe des nächsten."
+    },
+    {
+      "datei": "team-steckbrief/vorlage.md",
+      "gestern": "Titel, Beschreibung, Werkzeuge und Rechte je Agent.",
+      "heute": "Wird zur Tabelle der Bausteine in SYSTEM.md (vorlage-system/SYSTEM.md)."
+    },
+    {
+      "datei": "teams/LIESMICH.md",
+      "gestern": "Je Abteilung ein Team mit eigenen MCP-Werkzeugen und Rechten.",
+      "heute": "Werkzeuge und Rechte stehen jetzt in mcp/verbindungen.md deines Systems – und dazu kommt der FutureWay-MCP zum Hochladen."
+    },
+    {
+      "datei": "vorlagen/kosten-fehler-protokoll.md",
+      "gestern": "Kosten schätzen, Fehler und stoppende Regel festhalten.",
+      "heute": "Jeder Lauf kommt ins testprotokoll.md deines Systems – mit „gestoppt ja/nein“."
+    }
+  ],
+  "folien": [
+    1,
+    2,
+    4,
+    5
+  ]
+}

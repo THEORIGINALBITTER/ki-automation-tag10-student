@@ -1,0 +1,11 @@
+{
+  "hinweis": "Erfundene Belege, Lindgrün Haustechnik GmbH (fiktiv)",
+  "angebote": [
+    {"nr": "P7", "leistung": "Wärmepumpe statt Ölheizung", "preis_eur": 14500},
+    {"nr": "P8", "leistung": "Wärmepumpe statt Ölheizung", "preis_eur": 12000}
+  ],
+  "foerderung": [
+    {"angebot": "P7", "status": "bewilligt", "bescheid": "B7", "betrag_eur": 4350},
+    {"angebot": "P8", "status": "beantragt", "bescheid": null, "betrag_eur": null}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "2": {
+    "art": "hinweis",
+    "text": "Bauen kannst du auch in Claude Code statt in OpenBot – Ordner und Dateien sind dieselben. Hochladen geht in jedem Fall über Claude Code mit dem FutureWay-MCP im selben Projektordner (portfolio/drei-saetze.md)."
+  },
+  "4": {
+    "art": "hinweis",
+    "text": "Das Beispiel liegt fertig in system-vertrieb/, der leere Ordner zum Kopieren in vorlage-system/. In Claude Code liest CLAUDE.md mit der Zeile @AGENTS.md die Systemanweisung mit. Die Agenten in agents/ sind Rollenbeschreibungen; als Subagents in Claude Code gehören sie nach .claude/agents/ (wie die Agenten von Tag 08 und 09 hier im Ordner)."
+  },
+  "5": {
+    "art": "hinweis",
+    "text": "In der Woche waren eure Gruppen Vertrieb, Marketing, Personal und QM. Heute steht Finanzen zur Wahl – die QM-Gruppe nimmt einen der Fälle oder „eine eigene“ Abteilung. Die Fälle liegen in faelle/."
+  }
+}

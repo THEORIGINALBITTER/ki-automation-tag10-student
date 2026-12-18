@@ -1,0 +1,29 @@
+{
+  "nummer": "10",
+  "titel": "Dein Abteilungs-System · Tag 10",
+  "untertitel": "1.10 Projekttag: Dein Agenten-Team · Lindgrün Haustechnik (fiktiv)",
+  "datum": "2026-12-18",
+  "datum_lang": "Freitag, 18. Dezember 2026",
+  "einheit_id": "0f5f02f6-16e9-48cb-a63e-923d841af9d7",
+  "kurs_id": "c02b6c5f-cf64-48ef-8284-66f34cb9727e",
+  "sprechernotizen": false,
+  "gelernt": [
+    "Ein *Abteilungs-System* ist ein Ordner: README, SYSTEM.md, AGENTS.md, Agenten, Skills, Werkzeuge, Daten, Ergebnisse.",
+    "SYSTEM.md liest man zuerst: alle Bausteine in einer Tabelle und der Ablauf vom Eingang bis zur Freigabe durch einen Menschen.",
+    "AGENTS.md ist die Systemanweisung für alle Agenten – in Claude Code holt CLAUDE.md sie mit @AGENTS.md dazu.",
+    "Der Macher schreibt, der Prüfer prüft mit dem Skill. Ein Skill, den der Prüfer nicht nutzt, schützt nichts.",
+    "Ein System ist erst gut, wenn der Prüfer einen *absichtlich falschen* Fall stoppt.",
+    "Der Fremdtest findet Lücken, die du selbst nicht siehst – daraus wird eine verbesserte Regel.",
+    "Bauen in OpenBot, übertragen mit Claude Code und FutureWay-MCP, sehen im Portfolioprojekt der Lernplattform.",
+    "Version 1 ist der Plan, Version 2 die erste Lösung, Version 3 die Verbesserung – hochladen immer „als neue Version von ‚TITEL‘“.",
+    "Hoch gehen nur Textdateien mit erfundenen Daten – keine Schlüssel, keine echten Namen, nichts gesendet."
+  ],
+  "ausblick": "Nach der Weihnachtspause geht Modul 1 weiter. Das Thema von Tag 11 steht im Wochenplan noch nicht fest.",
+  "freies_projekt": {
+    "ideen": [
+      "Ein zweiter Fall für system-vertrieb/: eine Anfrage, deren Bescheid zu einer anderen Angebotsnummer gehört – stoppt die Prüfregel ihn?",
+      "Orchestrator obendrauf: Der Chef-Ablauf von Tag 09 (.claude/skills/bericht-chef/SKILL.md) verteilt mehrere Anfragen aus system-vertrieb/daten/anfragen.json an Macher und Prüfer.",
+      "Ein Fall aus faelle/ (Marketing, Personal oder Finanzen) als eigenes System aus vorlage-system/ bauen und mit einem Fremdtest prüfen lassen."
+    ]
+  }
+}
