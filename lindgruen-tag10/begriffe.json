@@ -78,5 +78,15 @@
         "suche": "als neue Version von"
       }
     ]
+  },
+  "Plan": {
+    "erklaerung": "Version 1 deines Systems: Ziel, Vorgang und der teure Fehler in drei Sätzen, dazu SYSTEM.md mit den geplanten Bausteinen. Den Plan stellst du kurz vor, bevor du baust.",
+    "stellen": [
+      {
+        "rolle": "Beispiel in",
+        "datei": "beispiel-bewerbung/README.md",
+        "suche": "Mein Plan in drei Sätzen"
+      }
+    ]
   }
 }

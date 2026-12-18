@@ -6,7 +6,7 @@
 
 1. Fall wählen: `../faelle/` (Vertrieb, Marketing, Personal oder Finanzen).
 2. Ordner kopieren: `../vorlage-system/` → z. B. `system-marketing/`.
-3. README.md und SYSTEM.md ausfüllen → **Version 1** hochladen (bis 09:50).
+3. Plan: README.md und SYSTEM.md ausfüllen und kurz vorstellen (Beispiel: `../beispiel-bewerbung/`). Mit deinem Claude verbinden und **Version 1** hochladen (bis 09:50).
 4. Macher, Prüfer und Skill bauen, alle Testfälle laufen lassen → **Version 2**.
 5. Änderungstest und Fremdtest, eine Regel verbessern → **Version 3**.
 

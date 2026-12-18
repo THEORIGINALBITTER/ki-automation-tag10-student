@@ -1,0 +1,8 @@
+{
+  "hinweis": "Erfundene Bewerbungen, Lindgrün Haustechnik GmbH (fiktiv)",
+  "bewerbungen": [
+    {"nr": "B-01", "name": "Alex Muster", "stelle": "Anlagenmechaniker/in SHK", "text": "Ausbildung Anlagenmechaniker SHK 2021 abgeschlossen, Führerschein Klasse B, Eintritt ab 1. März möglich."},
+    {"nr": "B-02", "name": "Sam Beispiel", "stelle": "Anlagenmechaniker/in SHK", "text": "Gesellenprüfung SHK 2023. Eintritt sofort möglich."},
+    {"nr": "B-03", "name": "Kim Probe", "stelle": "Anlagenmechaniker/in SHK", "text": "Ausbildung SHK 2019, Führerschein B, Eintritt ab April.", "testfall": "absichtlich falsch: Entwurf enthält eine Zusage"}
+  ]
+}
