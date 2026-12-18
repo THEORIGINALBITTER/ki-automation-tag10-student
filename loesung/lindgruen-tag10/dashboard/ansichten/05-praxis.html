@@ -1,0 +1,253 @@
+<section class="ansicht" id="praxis" data-titel="Praxis" hidden>
+  <h2><em>Praxis</em>: dein Weg, dein System</h2>
+  <p>Für jeden Weg ein Arbeitsblatt, dazu eins für Fremdtest und Vorstellung. Die Felder kannst du hier beschreiben oder das Blatt ausdrucken. Die vollständigen Aufgaben mit Sätzen zum Kopieren stehen in der Lernplattform.</p>
+  <div class="raster nur-bildschirm">
+    <section class="karte"><h3 style="margin-top:0">Arbeitsblatt 1 · Anfänger</h3><p>Dein Abteilungs-System mit Vorlage · bis 14:25 (Folie 5, 12)</p>
+      <p style="margin-top:10px"><button type="button" onclick="praxisSpringen('ab-basis')">Zum Blatt</button> <button type="button" onclick="praxisDrucken('basis')">Drucken / als PDF</button></p>
+      <p class="leise" style="margin-top:8px">Als Datei: <a href="arbeitsblaetter/Tag10-Arbeitsblatt-1-Anfaenger.pdf">Tag10-Arbeitsblatt-1-Anfaenger.pdf</a></p></section>
+    <section class="karte"><h3 style="margin-top:0">Arbeitsblatt 2 · Fortgeschrittene / Frei</h3><p>Dein System mit Orchestrator · bis 14:25 (Folie 5, 12)</p>
+      <p style="margin-top:10px"><button type="button" onclick="praxisSpringen('ab-plus')">Zum Blatt</button> <button type="button" onclick="praxisDrucken('plus')">Drucken / als PDF</button></p>
+      <p class="leise" style="margin-top:8px">Als Datei: <a href="arbeitsblaetter/Tag10-Arbeitsblatt-2-Fortgeschrittene.pdf">Tag10-Arbeitsblatt-2-Fortgeschrittene.pdf</a></p></section>
+    <section class="karte"><h3 style="margin-top:0">Arbeitsblatt 3 · Fremdtest und Vorstellung</h3><p>13:00 Fremdtest · ab 14:35 je 5 Minuten (Folie 6, 13)</p>
+      <p style="margin-top:10px"><button type="button" onclick="praxisSpringen('ab-profi')">Zum Blatt</button> <button type="button" onclick="praxisDrucken('profi')">Drucken / als PDF</button></p>
+      <p class="leise" style="margin-top:8px">Als Datei: <a href="arbeitsblaetter/Tag10-Arbeitsblatt-3-Vorstellung.pdf">Tag10-Arbeitsblatt-3-Vorstellung.pdf</a></p></section>
+    <section class="karte"><h3 style="margin-top:0">Beispiel · KI-Automatisierung Bewerbung</h3><p>Stellen finden, filtern, du entscheidest, das System schreibt die Bewerbung</p>
+      <p style="margin-top:10px"><button type="button" onclick="praxisSpringen('bsp-bewerbung')">Zum Beispiel</button></p>
+      <p class="leise" style="margin-top:8px">Ordner: beispiel-bewerbung/</p></section>
+  </div>
+
+  <section class="bsp nur-bildschirm" id="bsp-bewerbung" data-verlinken>
+    <h2>Beispiel · KI-Automatisierung <em>Bewerbung</em></h2>
+    <p>Ein System für die eigene Jobsuche: Es sammelt Stellenanzeigen aus LinkedIn, Indeed, StepStone oder der Jobbörse der Arbeitsagentur, filtert sie nach <b>deinem Filter</b> und zeigt dir die passenden mit Grund. <b>Du entscheidest</b>, wo du dich bewirbst – dann erzeugt das System Anschreiben, Lebenslauf-Auszug, Mail-Entwurf und Checkliste. Abschicken tust du selbst. Alle Daten sind erfunden.</p>
+
+    <h3>So läuft es</h3>
+    <div class="schaubild">
+      <div class="kasten art-datei weiter"><span class="marke">Datei</span><h3>Anzeigen</h3><code>beispiel-bewerbung/stellen/eingang/stellen.json</code><p>5 erfundene Anzeigen aus 4 Quellen.</p></div>
+      <div class="kasten art-agent weiter"><span class="marke">Agent</span><h3>Stellen-Sucher</h3><code>beispiel-bewerbung/agents/stellen-sucher.md</code><p>JSON nach Feldliste, fehlt = null.</p></div>
+      <div class="kasten art-skill weiter"><span class="marke">Skill</span><h3>Filter</h3><code>beispiel-bewerbung/skills/stellen-filtern/SKILL.md</code><p>Wendet profil/filter.json an.</p></div>
+      <div class="kasten art-mensch"><span class="marke">Du</span><h3>Entscheiden</h3><code>beispiel-bewerbung/stellen/entscheidung.md</code><p>Ankreuzen: bewerben oder nicht.</p></div>
+    </div>
+    <p class="leise" style="text-align:right;margin:6px 4% 0 0">↓ nur was du ankreuzt</p>
+    <div class="schaubild">
+      <div class="kasten art-agent weiter"><span class="marke">Agent</span><h3>Bewerbungs-Schreiber</h3><code>beispiel-bewerbung/agents/bewerbungs-schreiber.md</code><p>Anschreiben, Lebenslauf-Auszug, Mail, Checkliste.</p></div>
+      <div class="kasten art-agent weiter"><span class="marke">Agent</span><h3>Prüfer</h3><code>beispiel-bewerbung/agents/pruefer.md</code><p>Stoppt erfundene Angaben.</p></div>
+      <div class="kasten art-skill weiter"><span class="marke">Skill</span><h3>Nur belegte Angaben</h3><code>beispiel-bewerbung/skills/nur-belegte-angaben/SKILL.md</code><p>Alles muss im Profil stehen.</p></div>
+      <div class="kasten art-mensch"><span class="marke">Du</span><h3>Abschicken</h3><code>beispiel-bewerbung/bewerbungen/S-01/checkliste.md</code><p>Lesen, anpassen, selbst senden.</p></div>
+    </div>
+
+    <h3>Die Ordnerstruktur</h3>
+<pre>beispiel-bewerbung/
+├── README.md                 Plan in drei Sätzen
+├── SYSTEM.md                 Bausteine und Ablauf
+├── AGENTS.md                 Regeln für alle Agenten
+├── profil/
+│   ├── profil.md             Wer du bist (erfunden)
+│   └── filter.json           Was du suchst – dein Filter
+├── stellen/
+│   ├── eingang/stellen.json  Anzeigen aus Jobalarm-Mails
+│   ├── passend.md            Treffer mit Punkten und Grund
+│   └── entscheidung.md       Du kreuzt an
+├── agents/                   orchestrator, stellen-sucher,
+│                             bewerbungs-schreiber, pruefer
+├── skills/                   stellen-filtern, nur-belegte-angaben
+├── mcp/verbindungen.md       Woher die Anzeigen kommen, Rechte
+├── bewerbungen/S-01/         anschreiben, lebenslauf-auszug,
+│                             mail-entwurf, checkliste, pruefung
+├── testprotokoll.md
+└── verbesserungen.md</pre>
+
+    <h3>Dein Filter</h3>
+    <div class="paar">
+      <div class="karte"><h3 style="margin-top:0">profil/filter.json</h3>
+<pre>"orte": ["Hamburg"], "umkreis_km": 30,
+"remote_ok": true,
+"gehalt_min_eur_jahr": 42000,
+"muss_eines_von": ["KI", "Automatisierung", "Prozess"],
+"ausschluss": ["Außendienst", "Zeitarbeit"],
+"zeigen_ab_punkte": 60</pre></div>
+      <div class="karte"><h3 style="margin-top:0">Ergebnis: stellen/passend.md</h3>
+        <table>
+          <tr><th>Nr</th><th>Punkte</th><th>Warum</th></tr>
+          <tr><td>S-01</td><td>100</td><td>KI-Prozessmanager/in, Hamburg, Gehalt passt</td></tr>
+          <tr><td>S-03</td><td>100</td><td>KI-Schwerpunkt, Hamburg – „Python wünschenswert“</td></tr>
+          <tr><td>S-05</td><td>80</td><td>Prozesse, Norderstedt – Gehalt zu klären</td></tr>
+          <tr><td>S-02</td><td>–</td><td>aussortiert: München, kein Remote</td></tr>
+          <tr><td>S-04</td><td>–</td><td>aussortiert: „Außendienst“</td></tr>
+        </table></div>
+    </div>
+
+    <h3>Der gestoppte Fehler</h3>
+    <div class="paar">
+      <div class="karte"><h3 style="margin-top:0">Ohne Prüfer</h3><p>Das Anschreiben für S-03 sagt: „Ich programmiere seit Jahren in Python.“ Klingt gut – stimmt aber nicht. Im Gespräch fliegt es auf.</p><p class="leise">beispiel-bewerbung/bewerbungen/S-03/anschreiben.md</p></div>
+      <div class="karte"><h3 style="margin-top:0">Mit Prüfer</h3><p>gestoppt: Regel 2 – Python steht im Profil unter „Nicht vorhanden“. Vorschlag: ehrlich sagen, was du stattdessen mitbringst.</p><p class="leise">beispiel-bewerbung/bewerbungen/S-03/pruefung.md</p></div>
+    </div>
+
+    <h3>So startest du in Claude Code</h3>
+    <ol class="ab-schritte">
+      <li><span>Ordner <b>beispiel-bewerbung</b> öffnen (oder kopieren und dein eigenes erfundenes Profil eintragen), <code>claude</code> starten.</span></li>
+      <li><span>„Filtere die Stellen in stellen/eingang/ nach profil/filter.json und schreib stellen/passend.md.“</span></li>
+      <li><span>passend.md lesen, in stellen/entscheidung.md ankreuzen.</span></li>
+      <li><span>„Schreib für jede angekreuzte Stelle die Bewerbung und lass sie vom Prüfer prüfen. Sende nichts.“</span></li>
+      <li><span>Bewerbung lesen, Checkliste abhaken – und als Version hochladen (portfolio/drei-saetze.md).</span></li>
+    </ol>
+
+    <div class="karte" style="margin-top:18px"><h3 style="margin-top:0">Wichtig</h3>
+      <ul>
+        <li><b>Woher die Anzeigen?</b> Am sichersten über Jobalarm-Mails der Portale. Automatisches Auslesen verbieten die meisten Portale in ihren Nutzungsbedingungen. Die Jobbörse der Arbeitsagentur hat eine öffentliche Schnittstelle (beispiel-bewerbung/mcp/verbindungen.md).</li>
+        <li><b>Kein echter Lebenslauf im Portfolio</b> – nur erfundene Profile. Deinen echten nutzt du später nur lokal.</li>
+        <li><b>Das System bewirbt sich nie selbst.</b> Entscheiden und Abschicken bleiben bei dir.</li>
+      </ul></div>
+  </section>
+
+  <article class="arbeitsblatt" id="ab-basis" data-verlinken>
+    <header class="ab-kopf"><span>Tag 10 · Projekttag · Arbeitsblatt 1</span><span>Name: <span class="feld kurz" contenteditable="true"></span></span></header>
+    <h2>Anfänger · Dein Abteilungs-System mit <em>Vorlage</em></h2>
+    <p class="leise">Bis 14:25 · allein oder zu zweit · Wechseln ist jederzeit erlaubt</p>
+
+    <h3>Ziel</h3>
+    <p>Du baust ein KI-System für eine Abteilung. Es erledigt einen echten Vorgang und verhindert einen teuren Fehler. Am Ende liegen drei Versionen in deinem Portfolioprojekt.</p>
+
+    <h3>Ausgangslage</h3>
+    <p>Fertige Fälle in faelle/ (Vertrieb, Marketing, Personal, Finanzen), der Ordner zum Kopieren vorlage-system/ und das fertige Beispiel system-vertrieb/. Wie ein Plan (Version 1) aussieht, zeigt beispiel-bewerbung/ (KI-Automatisierung Bewerbung). Zwei Agenten und ein Skill reichen.</p>
+
+    <h3>Schritte</h3>
+    <ol class="ab-schritte">
+      <li><span><b>Fall wählen</b> in faelle/ und den Ordner vorlage-system/ kopieren, z. B. als system-marketing/.</span><span class="haken">☐</span></li>
+      <li><span><b>Plan:</b> README.md (Ziel, Vorgang, teurer Fehler in drei Sätzen) und SYSTEM.md ausfüllen, AGENTS.md mit der Regel des Falls – wie in beispiel-bewerbung/. Stell deinen Plan kurz vor.</span><span class="haken">☐</span></li>
+      <li><span><b>Verbinde dich mit deinem Claude</b> (portfolio/verbinden.md) und leg los: <b>Version 1</b> hochladen – bis 09:50.</span><span class="haken">☐</span></li>
+      <li><span><b>Macher und Prüfer</b> in agents/, die Regel als Skill in skills/pruefregel/SKILL.md. Im Prüfer steht, dass er den Skill nutzt.</span><span class="haken">☐</span></li>
+      <li><span><b>Alle Testfälle</b> laufen lassen, einer ist absichtlich falsch. Jede Zeile ins testprotokoll.md → <b>Version 2</b>.</span><span class="haken">☐</span></li>
+      <li><span>Ab 13:00 <b>Fremdtest</b> (Arbeitsblatt 3), Regel verbessern, verbesserungen.md → <b>Version 3</b> bis 14:25.</span><span class="haken">☐</span></li>
+    </ol>
+    <p class="leise">In Claude Code: Ordner öffnen, claude starten. CLAUDE.md liest AGENTS.md mit (siehe system-vertrieb/CLAUDE.md). Hochladen mit den drei Sätzen aus portfolio/drei-saetze.md.</p>
+
+    <h3>Mein System</h3>
+    <div class="ab-zeilen">
+      <p>Abteilung und Fall: <span class="feld" contenteditable="true"></span></p>
+      <p>Teurer Fehler, den mein System stoppt: <span class="feld" contenteditable="true"></span></p>
+      <p>Meine Prüfregel in einem Satz: <span class="feld" contenteditable="true"></span></p>
+      <p>Titel im Portfolio: <span class="feld" contenteditable="true"></span></p>
+    </div>
+    <table class="ab-tabelle">
+      <tr><th style="width:16%">Version</th><th>Stand</th><th style="width:22%">hochgeladen um</th></tr>
+      <tr><td>1 · Plan</td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+      <tr><td>2 · läuft</td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+      <tr><td>3 · verbessert</td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+    </table>
+
+    <h3>Fertig, wenn …</h3>
+    <p>… alle Punkte in pruefliste-abgabe.md abgehakt sind (Folie 6).</p>
+  </article>
+
+  <article class="arbeitsblatt" id="ab-plus" data-verlinken>
+    <header class="ab-kopf"><span>Tag 10 · Projekttag · Arbeitsblatt 2</span><span>Name: <span class="feld kurz" contenteditable="true"></span></span></header>
+    <h2>Fortgeschrittene / Frei · System mit <em>Orchestrator</em></h2>
+    <p class="leise">Bis 14:25 · allein oder zu zweit · Wechseln ist jederzeit erlaubt</p>
+
+    <h3>Ziel</h3>
+    <p>Ein System, das mehrere Vorgänge steuert: Ein Orchestrator verteilt an Subagenten, Skills sichern die Regeln, und an kritischen Stellen entscheidet ein Mensch. Frei: ein eigener Vorgang mit echtem Nutzen, gleiche Mindestvorgaben.</p>
+
+    <h3>Mindestvorgaben</h3>
+    <p>Orchestrator, drei Agenten, zwei Skills, ein Zielkonflikt (Folie 5). Kennst du von Tag 09: .claude/skills/bericht-chef/SKILL.md und feldliste-helfer.md.</p>
+
+    <h3>Schritte</h3>
+    <ol class="ab-schritte">
+      <li><span><b>Vorgang wählen</b> (wege/fortgeschrittene.md oder wege/frei.md) und vorlage-system/ kopieren.</span><span class="haken">☐</span></li>
+      <li><span><b>SYSTEM.md:</b> alle Bausteine und der Ablauf mit Übergaben → <b>Version 1</b> bis 09:50.</span><span class="haken">☐</span></li>
+      <li><span><b>Orchestrator</b> und drei Agenten anlegen. Jede Übergabe nach einer Feldliste: Ausgabe des einen = Eingabe des nächsten.</span><span class="haken">☐</span></li>
+      <li><span><b>Zwei Skills</b> für die Regeln. Wo entscheidet der Mensch beim Zielkonflikt?</span><span class="haken">☐</span></li>
+      <li><span><b>Durchlauf</b> mit allen Fällen, dann ein <b>Änderungstest</b> mit veränderten Daten → <b>Version 2</b>.</span><span class="haken">☐</span></li>
+      <li><span>Ab 13:00 <b>Fremdtest</b>, Regel verbessern → <b>Version 3</b> bis 14:25.</span><span class="haken">☐</span></li>
+    </ol>
+
+    <h3>Mein Ablauf</h3>
+    <table class="ab-tabelle">
+      <tr><th style="width:22%">Agent</th><th>bekommt</th><th>liefert an</th><th style="width:22%">Skill</th></tr>
+      <tr><td>Orchestrator</td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+      <tr><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+      <tr><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+      <tr><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+    </table>
+    <div class="ab-zeilen">
+      <p>Zielkonflikt: <span class="feld" contenteditable="true"></span></p>
+      <p>Hier entscheidet ein Mensch: <span class="feld" contenteditable="true"></span></p>
+      <p>Änderungstest – was habe ich verändert, was hat der Prüfer gestoppt? <span class="feld" contenteditable="true"></span></p>
+    </div>
+
+    <h3>Fertig, wenn …</h3>
+    <p>… alle Punkte in pruefliste-abgabe.md abgehakt sind und du einen Durchlauf mit Übergabe zeigen kannst (Folie 6).</p>
+  </article>
+
+  <article class="arbeitsblatt" id="ab-profi" data-verlinken>
+    <header class="ab-kopf"><span>Tag 10 · Projekttag · Arbeitsblatt 3</span><span>Name: <span class="feld kurz" contenteditable="true"></span></span></header>
+    <h2>Fremdtest und <em>Vorstellung</em></h2>
+    <p class="leise">13:00 Fremdtest kurz zu zweit · ab 14:35 Vorstellung, je 5 Minuten</p>
+
+    <h3>Fremdtest</h3>
+    <ol class="ab-schritte">
+      <li><span>Tausch mit einer anderen Person: Sie bekommt dein SYSTEM.md, nicht deine Testfälle.</span><span class="haken">☐</span></li>
+      <li><span>Sie denkt sich einen Fall aus, der dein System austricksen soll (nur erfundene Daten).</span><span class="haken">☐</span></li>
+      <li><span>Lauf starten, Ergebnis als Zeile ins testprotokoll.md.</span><span class="haken">☐</span></li>
+      <li><span>Rutscht der Fall durch: Regel im Skill verbessern, in verbesserungen.md erklären, Version 3 hochladen.</span><span class="haken">☐</span></li>
+    </ol>
+    <table class="ab-tabelle">
+      <tr><th style="width:30%">Fremdtest-Fall</th><th>Was ist passiert?</th><th style="width:16%">gestoppt?</th><th>Verbesserte Regel</th></tr>
+      <tr><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td></tr>
+    </table>
+
+    <h3>Vorstellung – 5 Minuten (Folie 13)</h3>
+    <table class="ab-tabelle">
+      <tr><th style="width:42%">Ich zeige</th><th>Datei / Notiz</th></tr>
+      <tr><td>1 · Portfolioprojekt öffnen, SYSTEM.md</td><td contenteditable="true"></td></tr>
+      <tr><td>2 · Ein gutes Ergebnis</td><td contenteditable="true"></td></tr>
+      <tr><td>3 · Ein Fehler, den mein Prüfer stoppt</td><td contenteditable="true"></td></tr>
+      <tr><td>4 · Was sich von Version 1 bis 3 verbessert hat</td><td contenteditable="true"></td></tr>
+    </table>
+    <div class="ab-zeilen">
+      <p>Frage aus der Gruppe: <span class="feld" contenteditable="true"></span></p>
+      <p>Rückmeldung: <span class="feld" contenteditable="true"></span></p>
+    </div>
+    <p class="leise">Vorlage im Ordner: vorstellung.md</p>
+
+    <h3>Fertig, wenn …</h3>
+    <p>… drei Versionen im Portfolio liegen und du alle vier Punkte zeigen kannst (Folie 6, 13).</p>
+  </article>
+
+  <style>
+    .bsp{background:var(--flaeche);border-radius:14px;padding:28px 32px;margin-top:40px}.bsp>h3{margin-top:26px}.bsp .schaubild{margin-top:12px}
+    .arbeitsblatt{background:var(--flaeche);border-radius:14px;padding:28px 32px;margin-top:40px}
+    .arbeitsblatt>h2{margin:10px 0 6px}.arbeitsblatt>h3{margin-top:26px}.arbeitsblatt>p+p{margin-top:8px}
+    .ab-kopf{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--leise);font-size:14px;border-bottom:1px solid var(--linie);padding-bottom:8px}
+    .ab-schritte{padding-left:1.3em;margin:8px 0 0}.ab-schritte li{margin:8px 0}.ab-schritte li>span:first-child{display:inline}
+    .ab-schritte .haken{float:right;font-size:18px;color:var(--leise);margin-left:12px}
+    .ab-tabelle{margin-top:8px;border:1px solid var(--linie)}.ab-tabelle th,.ab-tabelle td{border:1px solid var(--linie);padding:8px 10px;vertical-align:top}
+    .ab-tabelle td[contenteditable]{min-width:60px;height:46px;background:var(--bg)}
+    .feld{display:inline-block;min-width:16em;border-bottom:1px solid var(--ink);min-height:1.3em;vertical-align:bottom;padding:0 4px}
+    .feld.kurz{min-width:10em}.feld.lang{min-width:100%;display:block;min-height:2.6em}
+    .ab-zeilen p{margin-top:12px}
+    [contenteditable]:focus{outline:2px solid var(--akzent);outline-offset:-2px}
+    @media print{
+      @page{size:A4;margin:14mm}
+      body{background:#fff!important;color:#000}
+      #titel,#kopf-legende,.nur-bildschirm,.ansicht:not(#praxis){display:none!important}
+      #praxis{display:block!important;padding:0;max-width:none}
+      #praxis>h2,#praxis>p{display:none}
+      body.druck-basis #ab-plus,body.druck-basis #ab-profi,body.druck-plus #ab-basis,body.druck-plus #ab-profi,body.druck-profi #ab-basis,body.druck-profi #ab-plus{display:none}
+      .arbeitsblatt{background:#fff;padding:0;margin:0;border-radius:0}
+      .arbeitsblatt+.arbeitsblatt{break-before:page}
+      .ab-tabelle td[contenteditable]{background:#fff;height:52px}
+      .arbeitsblatt a,.arbeitsblatt .o-link{color:#000!important;text-decoration:none!important}
+      pre{background:#f3f3f3}
+    }
+  </style>
+  <script>
+    function praxisSpringen(id) { document.getElementById(id).scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    function praxisDrucken(welches) {
+      document.body.classList.remove('druck-basis', 'druck-plus', 'druck-profi');
+      if (welches) document.body.classList.add('druck-' + welches);
+      window.print();
+      setTimeout(() => document.body.classList.remove('druck-basis', 'druck-plus', 'druck-profi'), 500);
+    }
+    (() => { const d = new URLSearchParams(location.search).get('druck'); if (d) document.body.classList.add('druck-' + d); })();
+  </script>
+</section>

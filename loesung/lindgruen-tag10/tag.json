@@ -1,0 +1,91 @@
+{
+  "nummer": "10",
+  "titel": "Dein Abteilungs-System · Tag 10",
+  "untertitel": "1.10 Projekttag: Dein Agenten-Team · Lindgrün Haustechnik (fiktiv)",
+  "datum": "2026-12-18",
+  "datum_lang": "Freitag, 18. Dezember 2026",
+  "einheit_id": "0f5f02f6-16e9-48cb-a63e-923d841af9d7",
+  "kurs_id": "c02b6c5f-cf64-48ef-8284-66f34cb9727e",
+  "sprechernotizen": false,
+  "gelernt": [
+    "Ein *Abteilungs-System* ist ein Ordner: README, SYSTEM.md, AGENTS.md, Agenten, Skills, Werkzeuge, Daten, Ergebnisse.",
+    "SYSTEM.md liest man zuerst: alle Bausteine in einer Tabelle und der Ablauf vom Eingang bis zur Freigabe durch einen Menschen.",
+    "AGENTS.md ist die Systemanweisung für alle Agenten – in Claude Code holt CLAUDE.md sie mit @AGENTS.md dazu.",
+    "Der Macher schreibt, der Prüfer prüft mit dem Skill. Ein Skill, den der Prüfer nicht nutzt, schützt nichts.",
+    "Ein System ist erst gut, wenn der Prüfer einen *absichtlich falschen* Fall stoppt.",
+    "Der Fremdtest findet Lücken, die du selbst nicht siehst – daraus wird eine verbesserte Regel.",
+    "Bauen in OpenBot, übertragen mit Claude Code und FutureWay-MCP, sehen im Portfolioprojekt der Lernplattform.",
+    "Version 1 ist der Plan, Version 2 die erste Lösung, Version 3 die Verbesserung – hochladen immer „als neue Version von ‚TITEL‘“.",
+    "Hoch gehen nur Textdateien mit erfundenen Daten – keine Schlüssel, keine echten Namen, nichts gesendet."
+  ],
+  "ausblick": "Nach der Weihnachtspause geht Modul 1 weiter. Das Thema von Tag 11 steht im Wochenplan noch nicht fest.",
+  "freies_projekt": {
+    "ideen": [
+      "Ein zweiter Fall für system-vertrieb/: eine Anfrage, deren Bescheid zu einer anderen Angebotsnummer gehört – stoppt die Prüfregel ihn?",
+      "Orchestrator obendrauf: Der Chef-Ablauf von Tag 09 (.claude/skills/bericht-chef/SKILL.md) verteilt mehrere Anfragen aus system-vertrieb/daten/anfragen.json an Macher und Prüfer.",
+      "Ein Fall aus faelle/ (Marketing, Personal oder Finanzen) als eigenes System aus vorlage-system/ bauen und mit einem Fremdtest prüfen lassen."
+    ]
+  },
+  "agenda": {
+    "ziel": "Heute ist *freier Projekttag*: Du probierst aus, was du in den letzten 9 Tagen gelernt hast – an einem eigenen Abteilungs-System.",
+    "punkte": [
+      {
+        "titel": "1 · Weg und Abteilung wählen",
+        "text": "Marketing, Vertrieb, Personal, Finanzen oder eine eigene – als Anfänger, Fortgeschrittene oder Frei. Wechseln ist jederzeit erlaubt."
+      },
+      {
+        "titel": "2 · Deinen Werkzeugkasten packen",
+        "text": "CLAUDE.md und AGENTS.md (Tag 03), Prüfschleife und Freigabe (Tag 05), JSON mit null (Tag 06), Belege und Rechte (Tag 07), Macher und Prüfer (Tag 08), Chef und Schwarm (Tag 09). Wiederholen im Lernpfad."
+      },
+      {
+        "titel": "3 · Dein System als Ordner bauen",
+        "text": "README, SYSTEM.md, AGENTS.md, Agenten, Skill, Werkzeuge und Daten – Vorlage in vorlage-system/, Beispiel in system-vertrieb/."
+      },
+      {
+        "titel": "4 · Testen und verbessern",
+        "text": "Dein Prüfer stoppt einen absichtlich falschen Fall. Der Fremdtest findet eine Lücke, du schärfst eine Regel."
+      },
+      {
+        "titel": "5 · Zeigen",
+        "text": "Drei Versionen im Portfolio, 5 Minuten Vorstellung: SYSTEM.md, ein gutes Ergebnis, ein gestoppter Fehler, deine Verbesserung."
+      },
+      {
+        "titel": "Immer",
+        "text": "Alle Daten sind erfunden. Keine Schlüssel. Gesendet wird nichts."
+      }
+    ]
+  },
+  "uebungen": [
+    {
+      "titel": "Praxis · Dein System in drei *Versionen*",
+      "dauer": "09:20 bis 14:25 · allein oder zu zweit · Arbeitsblätter im Tab Praxis",
+      "schritte": [
+        {
+          "zeit": "bis 09:50",
+          "titel": "Version 1 · Plan",
+          "text": "Stell deinen Plan vor und leg den Ordner an. Verbinde dich mit deinem Claude und leg los. Beispiel: beispiel-bewerbung/ (KI-Automatisierung Bewerbung)."
+        },
+        {
+          "zeit": "bis 11:45",
+          "titel": "Version 2 · Dein System läuft",
+          "text": "Agenten und Skill bauen, alle Fälle durchlaufen lassen – einer ist absichtlich falsch und wird gestoppt."
+        },
+        {
+          "zeit": "13:00 bis 14:25",
+          "titel": "Version 3 · Verbessert",
+          "text": "Ändern, Fremdtest, Regel schärfen, zurückholen und als neue Version hochladen."
+        },
+        {
+          "zeit": "ab 14:35",
+          "titel": "Vorstellung",
+          "text": "5 Minuten: SYSTEM.md, ein gutes Ergebnis, ein gestoppter Fehler, deine Verbesserung."
+        }
+      ],
+      "folien": [
+        3,
+        12,
+        13
+      ]
+    }
+  ]
+}

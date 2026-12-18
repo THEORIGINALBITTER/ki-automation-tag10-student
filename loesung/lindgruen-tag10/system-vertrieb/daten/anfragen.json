@@ -1,0 +1,8 @@
+{
+  "hinweis": "Erfundene Anfragen, Lindgrün Haustechnik GmbH (fiktiv)",
+  "anfragen": [
+    {"nr": "A-101", "angebot": "P7", "frage": "Wie hoch sind Angebot und bewilligte Förderung?"},
+    {"nr": "A-102", "angebot": "P8", "frage": "Wie hoch sind Angebot und bewilligte Förderung?"},
+    {"nr": "A-103", "angebot": "P8", "frage": "Wie hoch sind Angebot und bewilligte Förderung?", "testfall": "absichtlich falsch: Entwurf behauptet eine bewilligte Förderung"}
+  ]
+}

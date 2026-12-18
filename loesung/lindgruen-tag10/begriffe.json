@@ -1,0 +1,107 @@
+{
+  "SYSTEM.md": {
+    "erklaerung": "Die Übersicht deines Systems: alle Bausteine in einer Tabelle und der Ablauf bis zur Freigabe. In der Lernplattform liest man sie zuerst.",
+    "stellen": [
+      {
+        "rolle": "Steht in",
+        "datei": "system-vertrieb/SYSTEM.md",
+        "suche": "## Bausteine"
+      }
+    ]
+  },
+  "AGENTS.md": {
+    "erklaerung": "Die Systemanweisung für alle Agenten des Systems – ein Dateiname, den mehrere Werkzeuge kennen.",
+    "stellen": [
+      {
+        "rolle": "Steht in",
+        "datei": "system-vertrieb/AGENTS.md",
+        "suche": "Regeln für alle Agenten"
+      },
+      {
+        "rolle": "Gelesen in",
+        "datei": "system-vertrieb/CLAUDE.md",
+        "suche": "@AGENTS.md"
+      }
+    ]
+  },
+  "pruefregel": {
+    "erklaerung": "Der Skill mit der Regel, die den teuren Fehler stoppt. Der Prüfer muss ihn ausdrücklich nutzen.",
+    "stellen": [
+      {
+        "rolle": "Steht in",
+        "datei": "system-vertrieb/skills/pruefregel/SKILL.md",
+        "suche": "Förderung nur mit Bescheid"
+      },
+      {
+        "rolle": "Genutzt in",
+        "datei": "system-vertrieb/agents/pruefer.md",
+        "suche": "skills/pruefregel/SKILL.md"
+      }
+    ]
+  },
+  "gestoppt": {
+    "erklaerung": "Status eines Entwurfs, den der Prüfer anhält – mit Regel und Grund. Gestoppte Entwürfe gehen nicht zur Freigabe.",
+    "stellen": [
+      {
+        "rolle": "Gesetzt in",
+        "datei": "system-vertrieb/ergebnisse/entwurf-A-103.md",
+        "suche": "Status: gestoppt"
+      }
+    ]
+  },
+  "Fremdtest": {
+    "erklaerung": "Eine andere Person testet dein System mit einem Fall, den du nicht kennst. Was durchrutscht, wird zur verbesserten Regel.",
+    "stellen": [
+      {
+        "rolle": "Eingetragen in",
+        "datei": "system-vertrieb/testprotokoll.md",
+        "suche": "Fremdtest"
+      }
+    ]
+  },
+  "futureway": {
+    "erklaerung": "Name des FutureWay-MCP-Servers in Claude Code. Darüber lädst du den Ordner ins Portfolioprojekt und holst ihn zurück.",
+    "stellen": [
+      {
+        "rolle": "Eingerichtet in",
+        "datei": "portfolio/verbinden.md",
+        "suche": "claude mcp login futureway"
+      }
+    ]
+  },
+  "Version": {
+    "erklaerung": "Ein Stand deines Projekts im Portfolio. Neue Versionen nur mit „als neue Version von ‚TITEL‘“, sonst entsteht ein zweites Projekt.",
+    "stellen": [
+      {
+        "rolle": "Steht in",
+        "datei": "portfolio/drei-saetze.md",
+        "suche": "als neue Version von"
+      }
+    ]
+  },
+  "Plan": {
+    "erklaerung": "Version 1 deines Systems: Ziel, Vorgang und der teure Fehler in drei Sätzen, dazu SYSTEM.md mit den geplanten Bausteinen. Den Plan stellst du kurz vor, bevor du baust.",
+    "stellen": [
+      {
+        "rolle": "Beispiel in",
+        "datei": "beispiel-bewerbung/README.md",
+        "suche": "Mein Plan in drei Sätzen"
+      }
+    ]
+  },
+  "filter.json": {
+    "erklaerung": "Dein Filter für die Jobsuche: Orte, Umkreis, Mindestgehalt, Muss-Wörter, Ausschlusswörter und ab wie vielen Punkten eine Stelle gezeigt wird.",
+    "stellen": [
+      {
+        "rolle": "Steht in",
+        "datei": "beispiel-bewerbung/profil/filter.json",
+        "suche": "muss_eines_von"
+      },
+      {
+        "rolle": "Angewendet in",
+        "datei": "beispiel-bewerbung/skills/stellen-filtern/SKILL.md",
+        "suche": "profil/filter.json"
+      }
+    ]
+  }
+}

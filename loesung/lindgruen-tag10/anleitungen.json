@@ -1,0 +1,52 @@
+{
+  "system-vertrieb/SYSTEM.md": {
+    "titel": "SYSTEM.md – die Übersicht deines Systems",
+    "schritte": [
+      "Kopiere <code>vorlage-system/SYSTEM.md</code> in deinen System-Ordner.",
+      "Trage jeden Baustein in die Tabelle ein: Datei und Aufgabe in einem Satz.",
+      "Schreib den Ablauf in vier Schritten: Eingang, Macher, Prüfer, Mensch gibt frei.",
+      "Trag die Testfälle ein – mindestens einen absichtlich falschen."
+    ],
+    "sag": "Lies README.md und schlag mir SYSTEM.md nach vorlage-system/SYSTEM.md vor. Schreib erst nach meinem Ja."
+  },
+  "system-vertrieb/AGENTS.md": {
+    "titel": "AGENTS.md – die Systemanweisung",
+    "schritte": [
+      "Regeln für alle Agenten: nur Belegtes, nichts senden, Status „zur Freigabe“ oder „gestoppt“.",
+      "Die Regel des Falls hineinschreiben (Vertrieb: Förderung nur mit Bescheid).",
+      "Rundengrenze: höchstens 2 Runden Macher ↔ Prüfer.",
+      "In Claude Code holt <code>system-vertrieb/CLAUDE.md</code> sie mit <code>@AGENTS.md</code> dazu."
+    ]
+  },
+  "system-vertrieb/mcp/": {
+    "titel": "mcp/verbindungen.md – Werkzeuge und Rechte",
+    "schritte": [
+      "Eine Zeile je Werkzeug: wer nutzt es, welches Recht (lesen/schreiben), wofür.",
+      "Senden bekommt niemand – das macht ein Mensch.",
+      "Den FutureWay-MCP zum Hochladen dazuschreiben (<code>portfolio/verbinden.md</code>)."
+    ]
+  },
+  "system-vertrieb/ergebnisse/": {
+    "titel": "Diese Entwürfe erzeugt dein System",
+    "schritte": [
+      "Nicht von Hand schreiben: Der Macher schreibt je Anfrage aus <code>daten/anfragen.json</code> einen Entwurf.",
+      "Der Prüfer setzt den Status: „zur Freigabe“ oder „gestoppt“ mit Grund.",
+      "A-103 ist absichtlich falsch – hier muss „gestoppt“ stehen."
+    ],
+    "sag": "Lass für A-101, A-102 und A-103 je einen Entwurf vom Macher schreiben und vom Prüfer prüfen. Sende nichts."
+  },
+  "system-vertrieb/testprotokoll.md": {
+    "titel": "Testprotokoll führen",
+    "schritte": [
+      "Je Lauf eine Zeile: Version, Fall, Erwartung, Ergebnis, gestoppt ja/nein.",
+      "Nach dem Fremdtest: Den Fall der anderen Person als eigene Zeile eintragen."
+    ]
+  },
+  "system-vertrieb/verbesserungen.md": {
+    "titel": "Verbesserungen von Version 1 bis 3",
+    "schritte": [
+      "Version 1 = Plan, Version 2 = erste Lösung, Version 3 = verbessert.",
+      "Bei Version 3 genau sagen, welche Regel sich nach dem Fremdtest geändert hat und warum."
+    ]
+  }
+}

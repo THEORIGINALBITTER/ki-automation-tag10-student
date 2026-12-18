@@ -1,0 +1,22 @@
+{
+  "logo.portal_schwarz": {
+    "datei": "logo-caslon-schwarz.svg",
+    "url": "https://portal.futureway-akademie.de/portal/logo-caslon-schwarz.svg",
+    "regel": "Logo im Portal-Kopf"
+  },
+  "logo.dunkel": {
+    "datei": "logo-caslon-weiss.svg",
+    "url": "https://futureway-akademie.de/marke/logo-caslon-weiss.svg",
+    "regel": "Dunkler Grund: ganz weiß"
+  },
+  "schrift.geist": {
+    "datei": "605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+    "url": "https://portal.futureway-akademie.de/_next/static/immutable/media/605ce01b664af129-s.p.0zr6hhvz-h9nw.woff2",
+    "regel": "Text (Portal), Lizenz OFL"
+  },
+  "schrift.newsreader": {
+    "datei": "75cb990346c55dc4-s.p.23oeb0afa3wba.woff2",
+    "url": "https://portal.futureway-akademie.de/_next/static/immutable/media/75cb990346c55dc4-s.p.23oeb0afa3wba.woff2",
+    "regel": "Überschriften (Portal, GF-Regel 06.12.2026), Lizenz OFL"
+  }
+}

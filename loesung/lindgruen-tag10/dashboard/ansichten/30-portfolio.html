@@ -1,0 +1,50 @@
+<section class="ansicht" id="portfolio" data-titel="Portfolio" data-verlinken data-legende="mensch programm werkzeug datei" hidden>
+  <h2>Ins <em>Portfolio</em>: bauen, übertragen, sehen</h2>
+  <p>Dein System liegt als Ordner auf deinem Rechner. Claude Code mit dem FutureWay-MCP überträgt ihn ins Portfolioprojekt der Lernplattform – dort sieht man Ordnerbaum, jede Datei und alle Versionen (Folie 2).</p>
+
+  <div class="schaubild">
+    <div class="kasten art-programm weiter"><span class="marke">Programm</span><h3>OpenBot</h3><code>system-vertrieb/README.md</code><p>Hier baust du dein System.</p></div>
+    <div class="kasten art-werkzeug weiter"><span class="marke">Werkzeug</span><h3>Claude Code + MCP</h3><code>portfolio/drei-saetze.md</code><p>Überträgt deinen Ordner.</p></div>
+    <div class="kasten art-datei"><span class="marke">Datei</span><h3>Portfolioprojekt</h3><code>portfolio/LIESMICH.md</code><p>Zeigt Ordner, Agenten, Skills und Versionen.</p></div>
+  </div>
+  <p class="leise">Hochladen geht nur mit Claude Code im selben Projektordner, nicht direkt aus OpenBot.</p>
+
+  <h3>1 · Verbinden – einmal pro Rechner (Folie 7)</h3>
+  <div class="schaubild">
+    <div class="kasten art-datei weiter"><span class="marke">Datei</span><h3>Mit Claude verbinden</h3><p>Seite in der Lernplattform öffnen.</p></div>
+    <div class="kasten art-werkzeug weiter"><span class="marke">Werkzeug</span><h3>Befehl kopieren</h3><p>Im Terminal im Projektordner einfügen.</p></div>
+    <div class="kasten art-mensch weiter"><span class="marke">Du</span><h3>Anmelden</h3><p>Dann auf „Verbinden“ klicken.</p></div>
+    <div class="kasten art-mensch"><span class="marke">Du</span><h3>Fertig</h3><p>Einmal pro Rechner, danach nie wieder.</p></div>
+  </div>
+  <p>Schritt für Schritt: portfolio/verbinden.md. Warte, bis deine Gruppe aufgerufen wird.</p>
+
+  <h3>2 · Drei Sätze (Folie 8)</h3>
+  <pre>Im Projektordner „claude“ starten, dann:
+
+1  Lade dieses Projekt in mein FutureWay-Portfolio.
+
+2  Lade dieses Projekt als neue Version von ‚TITEL‘
+   in mein FutureWay-Portfolio.
+
+3  Hol mein Projekt ‚TITEL‘ aus meinem
+   FutureWay-Portfolio in diesen Ordner.</pre>
+  <div class="paar">
+    <div class="karte"><h3 style="margin-top:0">Ohne „als neue Version“</h3><p>Du hast am Ende drei getrennte Projekte – keiner sieht den Fortschritt.</p></div>
+    <div class="karte"><h3 style="margin-top:0">Mit „als neue Version von ‚TITEL‘“</h3><p>Plan, erste Lösung und Verbesserung liegen als Version 1, 2 und 3 in einem Projekt.</p></div>
+  </div>
+
+  <h3>3 · Was hochgeht (Folie 10)</h3>
+  <table>
+    <tr><th>Geht</th><th>Geht nicht</th></tr>
+    <tr><td>Textdateien wie .md, .csv, .json, .py</td><td>Schlüssel, Passwörter und .env-Dateien</td></tr>
+    <tr><td>Erfundene Daten und Fälle</td><td>Echte Namen, Mails oder Firmendaten</td></tr>
+    <tr><td>Bis 1 MB je Version</td><td>Bilder und PDF, das kommt später</td></tr>
+  </table>
+  <p class="merksatz">Vor dem Hochladen zeigt Claude eine Vorschau. Erst lesen, dann Ja sagen.</p>
+
+  <h3>4 · Wenn es klemmt (Folie 11)</h3>
+  <details><summary>„Zu viele Anfragen“</summary><p>Warte bis zur nächsten vollen Minute.</p></details>
+  <details><summary>Befehl unbekannt</summary><p><code>claude update</code>, neues Terminal, noch einmal anmelden.</p></details>
+  <details><summary>Browser öffnet nicht</summary><p><code>claude mcp login futureway --no-browser</code>. Dann <code>claude</code> starten, <code>/mcp</code> eingeben, futureway wählen.</p></details>
+  <details><summary>Klappt nichts</summary><p>In OpenBot oder Claude Code weiterbauen und später hochladen. Dein Ordner geht nicht verloren.</p></details>
+</section>

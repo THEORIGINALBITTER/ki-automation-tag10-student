@@ -1,0 +1,12 @@
+{
+  "hinweis": "Mein Filter – erfunden. Was hier steht, entscheidet, welche Anzeigen ich überhaupt sehe.",
+  "orte": ["Hamburg"],
+  "umkreis_km": 30,
+  "remote_ok": true,
+  "arbeitszeit": ["Vollzeit", "Teilzeit"],
+  "gehalt_min_eur_jahr": 42000,
+  "muss_eines_von": ["KI", "Automatisierung", "Prozess"],
+  "ausschluss": ["Außendienst", "Zeitarbeit"],
+  "punkte": {"muss_wort": 40, "ort_oder_remote": 30, "gehalt_ok": 20, "passt_zum_profil": 10},
+  "zeigen_ab_punkte": 60
+}

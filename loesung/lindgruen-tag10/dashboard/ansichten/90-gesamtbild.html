@@ -1,0 +1,55 @@
+<section class="ansicht" data-in="gelernt" data-verlinken data-legende="mensch agent skill regel datei werkzeug" hidden>
+  <h2>Das <em>Gesamtbild</em>: dein Abteilungs-System</h2>
+  <p>Heute kam alles aus Modul 1 in einen Ordner. Oben der Ordner, in der Mitte der Lauf mit Macher und Prüfer, unten der Weg ins Portfolio. Klick auf einen Pfad: Das Ordnersystem zeigt die Datei.</p>
+
+  <h3 class="gb-ebene"><span>1</span> Der Ordner – so versteht man dein System</h3>
+  <div class="schaubild gb-reihe">
+    <div class="kasten art-datei weiter"><span class="marke">Datei</span><h3>README</h3><code>system-vertrieb/README.md</code><p>Ziel, Vorgang, Ergebnis.</p></div>
+    <div class="kasten art-datei weiter"><span class="marke">Datei</span><h3>SYSTEM</h3><code>system-vertrieb/SYSTEM.md</code><p>Bausteine und Ablauf.</p></div>
+    <div class="kasten art-regel weiter"><span class="marke">Regel</span><h3>Systemanweisung</h3><code>system-vertrieb/AGENTS.md</code><p>Gilt für alle Agenten.</p></div>
+    <div class="kasten art-regel"><span class="marke">Regel</span><h3>Werkzeuge und Rechte</h3><code>system-vertrieb/mcp/verbindungen.md</code><p>Senden darf niemand.</p></div>
+  </div>
+
+  <h3 class="gb-ebene"><span>2</span> Der Lauf – ein Fehler wird gestoppt</h3>
+  <div class="schaubild gb-reihe">
+    <div class="kasten art-datei weiter"><span class="marke">Datei</span><h3>Anfrage + Belege</h3><code>system-vertrieb/daten/belege.json</code><p>Erfunden.</p></div>
+    <div class="kasten art-agent weiter"><span class="marke">Agent</span><h3>Macher</h3><code>system-vertrieb/agents/macher.md</code><p>Nur Belegtes.</p></div>
+    <div class="kasten art-agent weiter"><span class="marke">Agent</span><h3>Prüfer</h3><code>system-vertrieb/agents/pruefer.md</code><p>Nutzt den Skill.</p></div>
+    <div class="kasten art-skill weiter"><span class="marke">Skill</span><h3>Prüfregel</h3><code>system-vertrieb/skills/pruefregel/SKILL.md</code><p>Förderung nur mit Bescheid.</p></div>
+    <div class="kasten art-mensch"><span class="marke">Du</span><h3>Freigabe</h3><code>system-vertrieb/ergebnisse/entwurf-A-103.md</code><p>Gestoppt bleibt gestoppt.</p></div>
+  </div>
+
+  <h3 class="gb-ebene"><span>3</span> Testen, verbessern, zeigen</h3>
+  <div class="raster gb-regeln">
+    <div class="kasten art-datei"><span class="marke">Datei</span><h3>Testprotokoll</h3><code>system-vertrieb/testprotokoll.md</code><p>Jeder Lauf, auch der Fremdtest.</p></div>
+    <div class="kasten art-regel"><span class="marke">Regel</span><h3>Verbesserungen</h3><code>system-vertrieb/verbesserungen.md</code><p>Version 1 bis 3.</p></div>
+    <div class="kasten art-werkzeug"><span class="marke">Werkzeug</span><h3>FutureWay-MCP</h3><code>portfolio/drei-saetze.md</code><p>Hochladen, neue Version, zurückholen.</p></div>
+    <div class="kasten art-regel"><span class="marke">Regel</span><h3>Fertig, wenn …</h3><code>pruefliste-abgabe.md</code><p>Fünf Punkte zum Abhaken.</p></div>
+    <div class="kasten art-mensch"><span class="marke">Du</span><h3>Vorstellung</h3><code>vorstellung.md</code><p>5 Minuten, vier Punkte.</p></div>
+  </div>
+
+  <div class="paar gb-greift">
+    <div class="karte"><h3 style="margin-top:0">Was greift wie?</h3>
+      <ul>
+        <li><b>SYSTEM.md</b> erklärt das System, <b>AGENTS.md</b> steuert die Agenten.</li>
+        <li>Der <b>Macher</b> schreibt, der <b>Prüfer</b> prüft mit dem <b>Skill</b> – ausdrücklich.</li>
+        <li>Ein <b>absichtlich falscher Fall</b> zeigt, dass die Prüfung wirkt; der <b>Fremdtest</b> findet die Lücke.</li>
+        <li>Der <b>FutureWay-MCP</b> überträgt den Ordner – mit Vorschau und deinem Ja.</li>
+        <li>Am Ende entscheidet ein <b>Mensch</b>. Gesendet wird nichts.</li>
+      </ul></div>
+    <div class="karte"><h3 style="margin-top:0">Die Woche in einem Ordner</h3>
+      <ol>
+        <li>Tag 08: Macher und Prüfer – .claude/skills/macher-pruefer/SKILL.md</li>
+        <li>Tag 09: ein Chef verteilt – .claude/skills/bericht-chef/SKILL.md</li>
+        <li>Heute: dein eigenes System, getestet und im Portfolio – system-vertrieb/SYSTEM.md</li>
+      </ol></div>
+  </div>
+
+  <style>
+    .gb-ebene{display:flex;align-items:center;gap:10px;margin-top:40px}
+    .gb-ebene>span{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--akzent);color:var(--aufakzent);font-size:16px;flex:none}
+    .gb-reihe{margin-top:14px}
+    .gb-regeln{margin-top:14px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+    .gb-greift{margin-top:32px}.gb-greift li{margin:6px 0}.gb-greift ul,.gb-greift ol{padding-left:1.2em;margin:8px 0 0}
+  </style>
+</section>
