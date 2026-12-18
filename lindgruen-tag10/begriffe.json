@@ -88,5 +88,20 @@
         "suche": "Mein Plan in drei Sätzen"
       }
     ]
+  },
+  "filter.json": {
+    "erklaerung": "Dein Filter für die Jobsuche: Orte, Umkreis, Mindestgehalt, Muss-Wörter, Ausschlusswörter und ab wie vielen Punkten eine Stelle gezeigt wird.",
+    "stellen": [
+      {
+        "rolle": "Steht in",
+        "datei": "beispiel-bewerbung/profil/filter.json",
+        "suche": "muss_eines_von"
+      },
+      {
+        "rolle": "Angewendet in",
+        "datei": "beispiel-bewerbung/skills/stellen-filtern/SKILL.md",
+        "suche": "profil/filter.json"
+      }
+    ]
   }
 }

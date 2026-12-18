@@ -24,7 +24,7 @@ Fallfirma: Lindgrün Haustechnik GmbH (fiktiv). Alle Daten sind erfunden.
 | `start-mac.command`, `start-windows.bat` | Doppelklick: baut neu und öffnet das Dashboard |
 | `.claude/skills/`, `.claude/agents/` | Skills und Agenten des Tages |
 | `system-vertrieb/` | Mustersystem nach Folie 4 (Anfänger, Vertrieb: Förderung nur mit Bescheid): README, SYSTEM.md, AGENTS.md, agents/, skills/pruefregel/, mcp/, daten/, ergebnisse/, testprotokoll.md, verbesserungen.md |
-| `beispiel-bewerbung/` | Beispiel Version 1 (Plan): KI-Automatisierung Bewerbung, Personal – README mit Plan in drei Sätzen, SYSTEM.md, AGENTS.md, daten/ |
+| `beispiel-bewerbung/` | Beispiel KI-Automatisierung Bewerbung (Jobsuche): profil/ (Profil, filter.json), stellen/ (eingang, passend, entscheidung), agents/ (orchestrator, stellen-sucher, bewerbungs-schreiber, pruefer), skills/ (stellen-filtern, nur-belegte-angaben), bewerbungen/, Testprotokoll – README mit Plan in drei Sätzen |
 | `vorlage-system/` | Leerer Ordner zum Kopieren für dein eigenes System |
 | `faelle/` | Anfänger-Fälle: Vertrieb, Marketing, Personal, Finanzen |
 | `wege/` | Die drei Wege: Anfänger, Fortgeschrittene, Frei |

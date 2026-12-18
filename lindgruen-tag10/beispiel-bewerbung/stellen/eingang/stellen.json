@@ -1,0 +1,10 @@
+{
+  "hinweis": "Erfundene Stellenanzeigen. Quelle = woher die Anzeige im echten Leben käme (Jobalarm-Mail oder kopiert).",
+  "stellen": [
+    {"nr": "S-01", "quelle": "LinkedIn (Jobalarm, Beispiel)", "titel": "Junior KI-Prozessmanager/in", "firma": "Nordwerk Logistik GmbH (fiktiv)", "ort": "Hamburg", "remote": "2 Tage", "arbeitszeit": "Vollzeit", "gehalt_eur_jahr": 48000, "anforderungen": ["Erfahrung mit Geschäftsprozessen", "Grundlagen KI-Agenten", "Kommunikationsstärke"]},
+    {"nr": "S-02", "quelle": "Indeed (Beispiel)", "titel": "Automatisierungsspezialist/in", "firma": "Südkamm Technik AG (fiktiv)", "ort": "München", "remote": "nein", "arbeitszeit": "Vollzeit", "gehalt_eur_jahr": 55000, "anforderungen": ["Prozessautomatisierung", "Python"]},
+    {"nr": "S-03", "quelle": "Jobbörse der Arbeitsagentur (Beispiel)", "titel": "Sachbearbeitung Kundendienst mit KI-Schwerpunkt", "firma": "Lindgrün Haustechnik GmbH (fiktiv)", "ort": "Hamburg", "remote": "nein", "arbeitszeit": "Teilzeit", "gehalt_eur_jahr": 43000, "anforderungen": ["Kundendienst-Erfahrung", "KI-Werkzeuge im Büro", "Python wünschenswert"]},
+    {"nr": "S-04", "quelle": "StepStone (Beispiel)", "titel": "Vertrieb KI-Lösungen im Außendienst", "firma": "Elbblick Software GmbH (fiktiv)", "ort": "Hamburg", "remote": "nein", "arbeitszeit": "Vollzeit", "gehalt_eur_jahr": 60000, "anforderungen": ["Außendienst", "Führerschein B"]},
+    {"nr": "S-05", "quelle": "LinkedIn (Beispiel)", "titel": "Assistenz Digitalisierung und Prozesse", "firma": "Hansekontor Verwaltung GmbH (fiktiv)", "ort": "Norderstedt", "remote": "nach Absprache", "arbeitszeit": "Vollzeit", "gehalt_eur_jahr": null, "anforderungen": ["Büroorganisation", "Interesse an KI"]}
+  ]
+}

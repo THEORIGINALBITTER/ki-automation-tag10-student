@@ -11,7 +11,93 @@
     <section class="karte"><h3 style="margin-top:0">Arbeitsblatt 3 · Fremdtest und Vorstellung</h3><p>13:00 Fremdtest · ab 14:35 je 5 Minuten (Folie 6, 13)</p>
       <p style="margin-top:10px"><button type="button" onclick="praxisSpringen('ab-profi')">Zum Blatt</button> <button type="button" onclick="praxisDrucken('profi')">Drucken / als PDF</button></p>
       <p class="leise" style="margin-top:8px">Als Datei: <a href="arbeitsblaetter/Tag10-Arbeitsblatt-3-Vorstellung.pdf">Tag10-Arbeitsblatt-3-Vorstellung.pdf</a></p></section>
+    <section class="karte"><h3 style="margin-top:0">Beispiel · KI-Automatisierung Bewerbung</h3><p>Stellen finden, filtern, du entscheidest, das System schreibt die Bewerbung</p>
+      <p style="margin-top:10px"><button type="button" onclick="praxisSpringen('bsp-bewerbung')">Zum Beispiel</button></p>
+      <p class="leise" style="margin-top:8px">Ordner: beispiel-bewerbung/</p></section>
   </div>
+
+  <section class="bsp nur-bildschirm" id="bsp-bewerbung" data-verlinken>
+    <h2>Beispiel · KI-Automatisierung <em>Bewerbung</em></h2>
+    <p>Ein System für die eigene Jobsuche: Es sammelt Stellenanzeigen aus LinkedIn, Indeed, StepStone oder der Jobbörse der Arbeitsagentur, filtert sie nach <b>deinem Filter</b> und zeigt dir die passenden mit Grund. <b>Du entscheidest</b>, wo du dich bewirbst – dann erzeugt das System Anschreiben, Lebenslauf-Auszug, Mail-Entwurf und Checkliste. Abschicken tust du selbst. Alle Daten sind erfunden.</p>
+
+    <h3>So läuft es</h3>
+    <div class="schaubild">
+      <div class="kasten art-datei weiter"><span class="marke">Datei</span><h3>Anzeigen</h3><code>beispiel-bewerbung/stellen/eingang/stellen.json</code><p>5 erfundene Anzeigen aus 4 Quellen.</p></div>
+      <div class="kasten art-agent weiter"><span class="marke">Agent</span><h3>Stellen-Sucher</h3><code>beispiel-bewerbung/agents/stellen-sucher.md</code><p>JSON nach Feldliste, fehlt = null.</p></div>
+      <div class="kasten art-skill weiter"><span class="marke">Skill</span><h3>Filter</h3><code>beispiel-bewerbung/skills/stellen-filtern/SKILL.md</code><p>Wendet profil/filter.json an.</p></div>
+      <div class="kasten art-mensch"><span class="marke">Du</span><h3>Entscheiden</h3><code>beispiel-bewerbung/stellen/entscheidung.md</code><p>Ankreuzen: bewerben oder nicht.</p></div>
+    </div>
+    <p class="leise" style="text-align:right;margin:6px 4% 0 0">↓ nur was du ankreuzt</p>
+    <div class="schaubild">
+      <div class="kasten art-agent weiter"><span class="marke">Agent</span><h3>Bewerbungs-Schreiber</h3><code>beispiel-bewerbung/agents/bewerbungs-schreiber.md</code><p>Anschreiben, Lebenslauf-Auszug, Mail, Checkliste.</p></div>
+      <div class="kasten art-agent weiter"><span class="marke">Agent</span><h3>Prüfer</h3><code>beispiel-bewerbung/agents/pruefer.md</code><p>Stoppt erfundene Angaben.</p></div>
+      <div class="kasten art-skill weiter"><span class="marke">Skill</span><h3>Nur belegte Angaben</h3><code>beispiel-bewerbung/skills/nur-belegte-angaben/SKILL.md</code><p>Alles muss im Profil stehen.</p></div>
+      <div class="kasten art-mensch"><span class="marke">Du</span><h3>Abschicken</h3><code>beispiel-bewerbung/bewerbungen/S-01/checkliste.md</code><p>Lesen, anpassen, selbst senden.</p></div>
+    </div>
+
+    <h3>Die Ordnerstruktur</h3>
+<pre>beispiel-bewerbung/
+├── README.md                 Plan in drei Sätzen
+├── SYSTEM.md                 Bausteine und Ablauf
+├── AGENTS.md                 Regeln für alle Agenten
+├── profil/
+│   ├── profil.md             Wer du bist (erfunden)
+│   └── filter.json           Was du suchst – dein Filter
+├── stellen/
+│   ├── eingang/stellen.json  Anzeigen aus Jobalarm-Mails
+│   ├── passend.md            Treffer mit Punkten und Grund
+│   └── entscheidung.md       Du kreuzt an
+├── agents/                   orchestrator, stellen-sucher,
+│                             bewerbungs-schreiber, pruefer
+├── skills/                   stellen-filtern, nur-belegte-angaben
+├── mcp/verbindungen.md       Woher die Anzeigen kommen, Rechte
+├── bewerbungen/S-01/         anschreiben, lebenslauf-auszug,
+│                             mail-entwurf, checkliste, pruefung
+├── testprotokoll.md
+└── verbesserungen.md</pre>
+
+    <h3>Dein Filter</h3>
+    <div class="paar">
+      <div class="karte"><h3 style="margin-top:0">profil/filter.json</h3>
+<pre>"orte": ["Hamburg"], "umkreis_km": 30,
+"remote_ok": true,
+"gehalt_min_eur_jahr": 42000,
+"muss_eines_von": ["KI", "Automatisierung", "Prozess"],
+"ausschluss": ["Außendienst", "Zeitarbeit"],
+"zeigen_ab_punkte": 60</pre></div>
+      <div class="karte"><h3 style="margin-top:0">Ergebnis: stellen/passend.md</h3>
+        <table>
+          <tr><th>Nr</th><th>Punkte</th><th>Warum</th></tr>
+          <tr><td>S-01</td><td>100</td><td>KI-Prozessmanager/in, Hamburg, Gehalt passt</td></tr>
+          <tr><td>S-03</td><td>100</td><td>KI-Schwerpunkt, Hamburg – „Python wünschenswert“</td></tr>
+          <tr><td>S-05</td><td>80</td><td>Prozesse, Norderstedt – Gehalt zu klären</td></tr>
+          <tr><td>S-02</td><td>–</td><td>aussortiert: München, kein Remote</td></tr>
+          <tr><td>S-04</td><td>–</td><td>aussortiert: „Außendienst“</td></tr>
+        </table></div>
+    </div>
+
+    <h3>Der gestoppte Fehler</h3>
+    <div class="paar">
+      <div class="karte"><h3 style="margin-top:0">Ohne Prüfer</h3><p>Das Anschreiben für S-03 sagt: „Ich programmiere seit Jahren in Python.“ Klingt gut – stimmt aber nicht. Im Gespräch fliegt es auf.</p><p class="leise">beispiel-bewerbung/bewerbungen/S-03/anschreiben.md</p></div>
+      <div class="karte"><h3 style="margin-top:0">Mit Prüfer</h3><p>gestoppt: Regel 2 – Python steht im Profil unter „Nicht vorhanden“. Vorschlag: ehrlich sagen, was du stattdessen mitbringst.</p><p class="leise">beispiel-bewerbung/bewerbungen/S-03/pruefung.md</p></div>
+    </div>
+
+    <h3>So startest du in Claude Code</h3>
+    <ol class="ab-schritte">
+      <li><span>Ordner <b>beispiel-bewerbung</b> öffnen (oder kopieren und dein eigenes erfundenes Profil eintragen), <code>claude</code> starten.</span></li>
+      <li><span>„Filtere die Stellen in stellen/eingang/ nach profil/filter.json und schreib stellen/passend.md.“</span></li>
+      <li><span>passend.md lesen, in stellen/entscheidung.md ankreuzen.</span></li>
+      <li><span>„Schreib für jede angekreuzte Stelle die Bewerbung und lass sie vom Prüfer prüfen. Sende nichts.“</span></li>
+      <li><span>Bewerbung lesen, Checkliste abhaken – und als Version hochladen (portfolio/drei-saetze.md).</span></li>
+    </ol>
+
+    <div class="karte" style="margin-top:18px"><h3 style="margin-top:0">Wichtig</h3>
+      <ul>
+        <li><b>Woher die Anzeigen?</b> Am sichersten über Jobalarm-Mails der Portale. Automatisches Auslesen verbieten die meisten Portale in ihren Nutzungsbedingungen. Die Jobbörse der Arbeitsagentur hat eine öffentliche Schnittstelle (beispiel-bewerbung/mcp/verbindungen.md).</li>
+        <li><b>Kein echter Lebenslauf im Portfolio</b> – nur erfundene Profile. Deinen echten nutzt du später nur lokal.</li>
+        <li><b>Das System bewirbt sich nie selbst.</b> Entscheiden und Abschicken bleiben bei dir.</li>
+      </ul></div>
+  </section>
 
   <article class="arbeitsblatt" id="ab-basis" data-verlinken>
     <header class="ab-kopf"><span>Tag 10 · Projekttag · Arbeitsblatt 1</span><span>Name: <span class="feld kurz" contenteditable="true"></span></span></header>
@@ -128,6 +214,7 @@
   </article>
 
   <style>
+    .bsp{background:var(--flaeche);border-radius:14px;padding:28px 32px;margin-top:40px}.bsp>h3{margin-top:26px}.bsp .schaubild{margin-top:12px}
     .arbeitsblatt{background:var(--flaeche);border-radius:14px;padding:28px 32px;margin-top:40px}
     .arbeitsblatt>h2{margin:10px 0 6px}.arbeitsblatt>h3{margin-top:26px}.arbeitsblatt>p+p{margin-top:8px}
     .ab-kopf{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--leise);font-size:14px;border-bottom:1px solid var(--linie);padding-bottom:8px}

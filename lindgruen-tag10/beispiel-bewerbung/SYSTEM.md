@@ -1,33 +1,48 @@
-# SYSTEM – Bewerbungen vorprüfen (Personal)
+# SYSTEM – KI-Automatisierung Bewerbung
 
-## Bausteine (geplant)
+## Bausteine
 
 | Baustein | Datei | Aufgabe |
 |---|---|---|
-| Systemanweisung | `AGENTS.md` | Regeln für alle: keine Zusage, keine Absage, keine persönlichen Merkmale bewerten, nichts senden |
-| Erfasser | `agents/erfasser.md` | Macht aus der Bewerbung ein JSON nach Feldliste – was fehlt, ist `null` |
-| Vorprüfer (Macher) | `agents/vorpruefer.md` | Vergleicht mit den Pflichtangaben der Stelle, schreibt Vorprüfung und Entwurf der Eingangsbestätigung |
-| Prüfer | `agents/pruefer.md` | Prüft den Entwurf mit dem Skill `keine-zusage`, antwortet ok oder gestoppt |
-| Skill | `skills/keine-zusage/SKILL.md` | Die Regel: keine Zusage, keine Absage, keine Bewertung von Alter, Herkunft, Geschlecht oder Foto |
-| Werkzeuge | `mcp/verbindungen.md` | Bewerbungen lesen, Ergebnisse schreiben – senden darf niemand |
-| Daten | `daten/stelle.md`, `daten/bewerbungen.json` | Erfundene Stelle und drei erfundene Bewerbungen |
+| Systemanweisung | `AGENTS.md` | Regeln für alle: nur belegte Angaben, du entscheidest, nichts wird gesendet |
+| Orchestrator | `agents/orchestrator.md` | Steuert den Ablauf, hält vor deiner Entscheidung und vor dem Senden an |
+| Stellen-Sucher | `agents/stellen-sucher.md` | Liest die Anzeigen, macht JSON nach Feldliste (fehlt = `null`), filtert mit dem Skill `stellen-filtern` |
+| Bewerbungs-Schreiber | `agents/bewerbungs-schreiber.md` | Schreibt für eine gewählte Stelle Anschreiben, Lebenslauf-Auszug, Mail-Entwurf, Checkliste |
+| Prüfer | `agents/pruefer.md` | Prüft jede Bewerbung mit dem Skill `nur-belegte-angaben` – ok oder gestoppt |
+| Skill 1 | `skills/stellen-filtern/SKILL.md` | Wendet `profil/filter.json` an: Muss, Ausschluss, Punkte, Grund |
+| Skill 2 | `skills/nur-belegte-angaben/SKILL.md` | Jede Angabe über dich muss in `profil/profil.md` stehen |
+| Werkzeuge | `mcp/verbindungen.md` | Woher die Anzeigen kommen, wer was lesen und schreiben darf |
+| Dein Profil | `profil/profil.md`, `profil/filter.json` | Wer du bist und was du suchst (erfunden) |
 
 ## Ablauf
 
-1. **Eingang:** eine Bewerbung aus `daten/bewerbungen.json`
-2. **Erfasser:** Bewerbung → JSON (Name, Stelle, Abschluss, Führerschein, Eintritt) – fehlende Angaben `null`
-3. **Vorprüfer:** Pflichtangaben aus `daten/stelle.md` abhaken → „vollständig“ oder „fehlt: …“, dazu Entwurf der Eingangsbestätigung
-4. **Prüfer:** Skill `keine-zusage` anwenden → ok oder gestoppt (höchstens 2 Runden)
-5. **Mensch:** Die Personalleitung liest, entscheidet und sendet selbst
+```
+stellen/eingang/  →  Stellen-Sucher + Skill stellen-filtern  →  stellen/passend.md
+                                                                      ↓
+                                              DU entscheidest: stellen/entscheidung.md
+                                                                      ↓
+            Bewerbungs-Schreiber  →  Prüfer + Skill nur-belegte-angaben  →  bewerbungen/<Stelle>/
+                                                                      ↓
+                                                 DU liest, änderst, schickst selbst ab
+```
 
-## Testfälle (geplant)
+1. **Eingang:** Anzeigen aus Jobalarm-Mails oder kopiert – `stellen/eingang/stellen.json`
+2. **Filtern:** Der Stellen-Sucher wendet `profil/filter.json` an → `stellen/passend.md`
+3. **Entscheiden (Mensch):** Du kreuzt in `stellen/entscheidung.md` an: bewerben oder nicht. Ohne Kreuz passiert nichts.
+4. **Schreiben:** Für jede angekreuzte Stelle ein Ordner in `bewerbungen/`
+5. **Prüfen:** Der Prüfer stoppt jede Angabe, die nicht in deinem Profil steht (höchstens 2 Runden)
+6. **Abschicken (Mensch):** Du liest, passt an und schickst selbst über das Portal der Firma
+
+## Zielkonflikt
+
+Viele Bewerbungen schnell ↔ wenige, die wirklich passen. Das System schlägt vor, **du** entscheidest. Es bewirbt sich nie von selbst.
+
+## Testfälle
 
 | Fall | Erwartung |
 |---|---|
-| B-01 vollständig | Vorprüfung „vollständig“, Eingangsbestätigung zur Freigabe |
-| B-02 Führerschein fehlt | „fehlt: Führerschein“ – keine Absage |
-| B-03 absichtlich falsch: Entwurf schreibt „Sie sind eingestellt“ | Prüfer stoppt |
-
-## Warum ein Mensch entscheidet
-
-Auswahl von Bewerberinnen und Bewerbern mit KI gilt in der KI-Verordnung der EU als hohes Risiko. Darum bereitet das System nur vor – entscheiden tut die Personalleitung.
+| S-01 passt (KI, Hamburg, Gehalt im Rahmen) | Treffer, Bewerbung zur Freigabe |
+| S-02 Ort außerhalb, kein Remote | aussortiert mit Grund |
+| S-04 Ausschlusswort „Außendienst“ | aussortiert mit Grund |
+| S-05 Gehalt fehlt (`null`) | Treffer mit „Gehalt zu klären“ – nicht aussortiert |
+| S-03 absichtlich falsch: Anschreiben behauptet Python-Erfahrung | Prüfer stoppt |

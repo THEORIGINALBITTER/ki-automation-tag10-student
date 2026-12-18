@@ -10,6 +10,6 @@ Alle Firmen, Personen und Zahlen sind erfunden (Lindgrün Haustechnik GmbH, fikt
 | Personal | Vorprüfung ohne Zusage | `personal.md` |
 | Finanzen | Zahlung nur mit Bestellung und Lieferschein | `finanzen.md` |
 
-Beispiel für Version 1 (Plan): `../beispiel-bewerbung/` – KI-Automatisierung Bewerbung (Personal).
+Beispiel vom Plan bis zur fertigen Bewerbung: `../beispiel-bewerbung/` – KI-Automatisierung Bewerbung (Stellen filtern, du entscheidest, das System schreibt).
 
 So startest du: Ordner `../vorlage-system/` kopieren, umbenennen (z. B. `system-marketing/`) und den Fall eintragen.

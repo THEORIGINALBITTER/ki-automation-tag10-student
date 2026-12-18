@@ -2,4 +2,5 @@
 
 @AGENTS.md
 
-Plan: SYSTEM.md. Hochladen: ../portfolio/drei-saetze.md
+Start: „Filtere die Stellen in stellen/eingang/ nach profil/filter.json.“
+Hochladen: ../portfolio/drei-saetze.md
