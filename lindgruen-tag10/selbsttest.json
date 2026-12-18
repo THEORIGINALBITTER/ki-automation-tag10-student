@@ -1,61 +1,228 @@
 {
  "fragen": [
   {
-   "thema": "Der *Ordner*",
-   "frage": "Was gehört in README.md?",
+   "thema": "Tag 07 · *Belege*",
+   "frage": "Was gehört zu jeder Aussage in einer Recherche mit Belegen?",
    "optionen": [
-    "Ziel, Vorgang, Ergebnis",
-    "Die Regeln für alle Agenten",
-    "Die Liste aller Testläufe"
+    "Aussage, Quelle, Stand und geprueft",
+    "Nur die Aussage selbst",
+    "Eine Einschätzung, wie sicher die KI ist"
    ],
    "richtig": [
     0
    ],
-   "erklaerung": "README sagt, wofür das System da ist. Regeln stehen in AGENTS.md, Läufe im Testprotokoll.",
-   "datei": "system-vertrieb/README.md"
+   "erklaerung": "So kann jeder nachsehen, woher eine Aussage kommt und ob sie geprüft ist."
   },
   {
-   "thema": "Der *Ordner*",
-   "frage": "Wofür ist SYSTEM.md da?",
+   "thema": "Tag 07 · *Belege*",
+   "frage": "Eine KI nennt eine Studie mit Autor und Jahr. Was tust du, bevor du sie weitergibst?",
    "optionen": [
-    "Für die Agenten als Anweisung",
-    "Als Übersicht: Bausteine in einer Tabelle und der Ablauf bis zur Freigabe",
-    "Für die Zugangsdaten zum Portfolio"
+    "Nichts, mit Autor und Jahr ist sie belegt",
+    "Die KI fragen, ob sie sicher ist, und dann weitergeben",
+    "Die Quelle selbst öffnen und prüfen – KI kann Quellen erfinden"
+   ],
+   "richtig": [
+    2
+   ],
+   "erklaerung": "Halluzinierte Quellen sehen echt aus. Geprüft ist erst, was ein Mensch nachgesehen hat."
+  },
+  {
+   "thema": "Tag 07 · *Belege*",
+   "frage": "Wofür steht MCP im Bild der Steckdosenleiste?",
+   "optionen": [
+    "Ein Modell, das besonders klug ist",
+    "Ein Anschluss, über den Agenten an Werkzeuge und Daten kommen – mit Rechten",
+    "Ein Speicher für alte Chats"
    ],
    "richtig": [
     1
+   ],
+   "erklaerung": "MCP verbindet Agenten mit Programmen. Was sie dort dürfen, legen Rechte fest."
+  },
+  {
+   "thema": "Tag 08 · *Team* und Rechte",
+   "frage": "Warum prüft nicht derselbe Agent, der den Entwurf geschrieben hat?",
+   "optionen": [
+    "Weil ein eigener Prüfer mit eigener Prüfliste Fehler findet, die der Macher übersieht.",
+    "Weil ein Agent nur eine Datei lesen darf.",
+    "Weil das Sprachmodell sonst zu teuer wird."
+   ],
+   "richtig": [
+    0
+   ],
+   "erklaerung": "Macher und Prüfer trennen: Der Prüfer schaut mit frischem Blick und eigener Prüfliste auf den Entwurf."
+  },
+  {
+   "thema": "Tag 08 · *Team* und Rechte",
+   "frage": "Was kommt bei einer Rolle zuerst?",
+   "optionen": [
+    "Die Rechte – dann sieht man, was der Agent kann.",
+    "Der Name des Agenten.",
+    "Die Aufgabe – die Rechte folgen daraus."
+   ],
+   "richtig": [
+    2
+   ],
+   "erklaerung": "Zuerst die Aufgabe: Wer macht was? Dann bekommt der Agent nur die Rechte, die er für diese Aufgabe braucht."
+  },
+  {
+   "thema": "Tag 08 · *Team* und Rechte",
+   "frage": "Welche Zeile in diesem Steckbrief des Antwort-Agenten ist falsch?",
+   "format": "fehler_finden",
+   "zeilen": [
+    "name: antwort-agent",
+    "description: Schreibt Antwortentwürfe aus dem Übergabe-JSON.",
+    "tools: Read",
+    "Wenn der Entwurf gut ist, sendet er die Mail selbst ab."
+   ],
+   "fehler": [
+    3
+   ],
+   "erklaerung": "Der Antwort-Agent sendet nie. Senden bleibt beim Menschen – nach seinem ausdrücklichen Ja.",
+   "datei": ".claude/agents/antwort-agent.md"
+  },
+  {
+   "thema": "Tag 08 · *Team* und Rechte",
+   "frage": "Wohin gehören mail_senden, veroeffentlichen und Bash?",
+   "optionen": [
+    "allow",
+    "ask",
+    "deny"
+   ],
+   "richtig": [
+    2
+   ],
+   "erklaerung": "deny = blockiert, auch wenn jemand im Chat darum bittet. Senden und Veröffentlichen hat kein Team."
+  },
+  {
+   "thema": "Tag 08 · *Team* und Rechte",
+   "frage": "Frau Raddatz nennt keine Kundennummer. Was steht im Übergabe-JSON bei kundennummer?",
+   "optionen": [
+    "Eine passende Nummer, die der Agent sich ausdenkt",
+    "null",
+    "\"unbekannt, bitte nachfragen\""
+   ],
+   "richtig": [
+    1
+   ],
+   "erklaerung": "Was fehlt, ist null. Nichts erfinden – sonst weiß der nächste Agent nicht, dass er nachfragen muss.",
+   "datei": "uebergabe/raddatz.json"
+  },
+  {
+   "thema": "Tag 08 · *Team* und Rechte",
+   "frage": "Der Prüfer meldet nach Runde 3 immer noch Mängel. Was passiert?",
+   "optionen": [
+    "Runde 4, 5, 6 – bis ok: true kommt.",
+    "Der Macher sendet trotzdem.",
+    "Schluss: Der Mensch entscheidet."
+   ],
+   "richtig": [
+    2
+   ],
+   "erklaerung": "Höchstens drei Runden. Bei ok: true oder nach Runde 3 entscheidet der Mensch."
+  },
+  {
+   "thema": "Tag 09 · *Chef* und Schwarm",
+   "frage": "Lindgrün will 45 Reklamationen bis Mittag nach Ursache sortieren. Welches Muster passt?",
+   "optionen": [
+    "Schwarm: drei Helfer je 15, einer führt zusammen",
+    "Kette",
+    "Gegenprüfung bei jeder Reklamation"
+   ],
+   "richtig": [
+    0
+   ],
+   "erklaerung": "Viel gleichartige Arbeit und wenig Zeit: Der Schwarm teilt auf und spart Laufzeit."
+  },
+  {
+   "thema": "Tag 09 · *Chef* und Schwarm",
+   "frage": "Wer ist in Claude Code der Chef?",
+   "optionen": [
+    "Ein Subagent, der weitere Subagents startet",
+    "Der MCP-Server",
+    "Deine Sitzung, gesteuert vom Skill bericht-chef"
+   ],
+   "richtig": [
+    2
+   ],
+   "erklaerung": "Subagents starten keine weiteren Subagents. Deshalb verteilt deine Sitzung an die Helfer.",
+   "datei": ".claude/skills/bericht-chef/SKILL.md"
+  },
+  {
+   "thema": "Tag 09 · *Chef* und Schwarm",
+   "frage": "Welche Zeile in diesem Helfer-Steckbrief ist falsch?",
+   "format": "fehler_finden",
+   "zeilen": [
+    "name: service-zahlen",
+    "description: Zählt die Serviceaufträge einer Woche, antwortet nur mit JSON.",
+    "tools: Read",
+    "Fehlt eine Zahl, schätzt er einen plausiblen Wert."
+   ],
+   "fehler": [
+    3
+   ],
+   "erklaerung": "Was fehlt, ist null. Ein Helfer schätzt nie.",
+   "datei": ".claude/agents/service-zahlen.md"
+  },
+  {
+   "thema": "Tag 09 · *Chef* und Schwarm",
+   "frage": "Ein Helfer antwortet nicht. Was tut der Chef?",
+   "optionen": [
+    "Die Zahl schätzen",
+    "Einmal nachfragen, dann anhalten und dich fragen",
+    "Weiter warten"
+   ],
+   "richtig": [
+    1
+   ],
+   "erklaerung": "Nie schätzen, nie endlos warten."
+  },
+  {
+   "thema": "Tag 09 · *Chef* und Schwarm",
+   "frage": "Chef und Schwarm aus 4 Helfern, 3 Runden, 10.000 Token je Runde. Wie viele Token?",
+   "optionen": [
+    "40.000",
+    "120.000",
+    "150.000"
+   ],
+   "richtig": [
+    2
+   ],
+   "erklaerung": "5 Agenten × 3 Runden × 10.000 = 150.000 (Folie 22)."
+  },
+  {
+   "thema": "Tag 09 · *Chef* und Schwarm",
+   "frage": "Wo steckt die Stille Post?",
+   "format": "fehler_finden",
+   "zeilen": [
+    "Chef an Service-Zahlen: Servicedaten KW 51",
+    "Service-Zahlen an Chef: 8 Aufträge, 2 Reklamationen",
+    "Chef an Vertriebs-Zahlen: Vertriebsdaten KW 51",
+    "Vertriebs-Zahlen an Chef: 5 Vorgänge, 2 angenommen",
+    "Chef an dich: 8 Aufträge, 0 Reklamationen, 5 Vorgänge"
+   ],
+   "fehler": [
+    4
+   ],
+   "erklaerung": "Der Helfer meldet 2 Reklamationen, im Bericht steht 0.",
+   "datei": "protokoll/stille-post-beispiel.md"
+  },
+  {
+   "thema": "Heute · *System* und Portfolio",
+   "frage": "Wofür ist SYSTEM.md da?",
+   "optionen": [
+    "Als Übersicht: Bausteine in einer Tabelle und der Ablauf bis zur Freigabe",
+    "Für die Agenten als Anweisung",
+    "Für die Zugangsdaten zum Portfolio"
+   ],
+   "richtig": [
+    0
    ],
    "erklaerung": "SYSTEM.md liest man zuerst. Zugangsdaten gehören nie in den Ordner.",
    "datei": "system-vertrieb/SYSTEM.md"
   },
   {
-   "thema": "Der *Ordner*",
-   "frage": "Wie liest Claude Code die Systemanweisung aus AGENTS.md?",
-   "optionen": [
-    "Gar nicht, nur OpenBot kann das",
-    "Man muss sie in jeden Agenten kopieren",
-    "Über CLAUDE.md mit der Zeile @AGENTS.md"
-   ],
-   "richtig": [
-    2
-   ],
-   "erklaerung": "CLAUDE.md holt AGENTS.md mit @AGENTS.md dazu.",
-   "datei": "system-vertrieb/CLAUDE.md"
-  },
-  {
-   "thema": "Der *Ordner*",
-   "frage": "Bring die Dateien in die Reihenfolge, in der du sie für Version 1 anlegst.",
-   "format": "reihenfolge",
-   "schritte": [
-    "README.md – Ziel, Vorgang, Ergebnis",
-    "SYSTEM.md – Bausteine und Ablauf",
-    "AGENTS.md – Systemanweisung",
-    "Version 1 hochladen"
-   ],
-   "erklaerung": "Erst das Ziel, dann die Übersicht, dann die Regeln – und bis 09:50 hochladen."
-  },
-  {
-   "thema": "*Macher* und Prüfer",
+   "thema": "Heute · *System* und Portfolio",
    "frage": "Angebot P8 über 12.000 €, Förderung beantragt, kein Bescheid. Was darf im Entwurf stehen?",
    "optionen": [
     "Preis 12.000 €, Förderung noch nicht entschieden",
@@ -69,7 +236,7 @@
    "datei": "system-vertrieb/daten/belege.json"
   },
   {
-   "thema": "*Macher* und Prüfer",
+   "thema": "Heute · *System* und Portfolio",
    "frage": "Welche Zeile in diesem Prüfer ist falsch?",
    "format": "fehler_finden",
    "zeilen": [
@@ -85,35 +252,21 @@
    "datei": "system-vertrieb/agents/pruefer.md"
   },
   {
-   "thema": "*Macher* und Prüfer",
+   "thema": "Heute · *System* und Portfolio",
    "frage": "Wann ist dein System „fertig“ im Sinne der Abgabe?",
    "optionen": [
     "Wenn alle guten Fälle durchlaufen",
-    "Wenn der Prüfer einen absichtlich falschen Fall stoppt",
-    "Wenn der Macher keine Fehler mehr macht"
+    "Wenn der Macher keine Fehler mehr macht",
+    "Wenn der Prüfer einen absichtlich falschen Fall stoppt"
    ],
    "richtig": [
-    1
+    2
    ],
    "erklaerung": "Nur ein gestoppter Fehler beweist, dass die Prüfung wirkt.",
    "datei": "pruefliste-abgabe.md"
   },
   {
-   "thema": "*Macher* und Prüfer",
-   "frage": "Wie viele Runden zwischen Macher und Prüfer erlaubt AGENTS.md im Beispiel?",
-   "optionen": [
-    "Unbegrenzt, bis es passt",
-    "Genau 1",
-    "Höchstens 2, dann fragt das System den Menschen"
-   ],
-   "richtig": [
-    2
-   ],
-   "erklaerung": "Die Rundengrenze kennst du von Tag 08 und 09: Sie verhindert Endlosschleifen.",
-   "datei": "system-vertrieb/AGENTS.md"
-  },
-  {
-   "thema": "*Macher* und Prüfer",
+   "thema": "Heute · *System* und Portfolio",
    "frage": "Welche Zeile in dieser Prüfregel ist zu schwach?",
    "format": "fehler_finden",
    "zeilen": [
@@ -129,63 +282,7 @@
    "datei": "system-vertrieb/skills/pruefregel/SKILL.md"
   },
   {
-   "thema": "Der *Orchestrator*",
-   "frage": "Was verlangt der Fortgeschrittenen-Weg mindestens?",
-   "optionen": [
-    "Zwei Agenten, ein Skill",
-    "Orchestrator, drei Agenten, zwei Skills, Zielkonflikt",
-    "Ein Agent mit vielen Werkzeugen"
-   ],
-   "richtig": [
-    1
-   ],
-   "erklaerung": "Zwei Agenten und ein Skill sind der Anfänger-Weg.",
-   "datei": "wege/fortgeschrittene.md"
-  },
-  {
-   "thema": "Der *Orchestrator*",
-   "frage": "Welche Datei aus Tag 09 ist schon ein Orchestrator?",
-   "optionen": [
-    ".claude/skills/bericht-chef/SKILL.md",
-    ".claude/agents/pruef-agent.md",
-    "feldliste-uebergabe.md"
-   ],
-   "richtig": [
-    0
-   ],
-   "erklaerung": "Mit bericht-chef war deine Sitzung der Chef: verteilen, sammeln, zusammenführen.",
-   "datei": ".claude/skills/bericht-chef/SKILL.md"
-  },
-  {
-   "thema": "Der *Orchestrator*",
-   "frage": "Die QM-Gruppe findet ihre Abteilung nicht in der Liste. Was tut sie?",
-   "optionen": [
-    "Sie wartet auf Montag",
-    "Sie macht beim Vertrieb mit",
-    "Sie wählt einen Fall aus faelle/ oder „eine eigene“ Abteilung"
-   ],
-   "richtig": [
-    2
-   ],
-   "erklaerung": "Zur Wahl stehen Marketing, Vertrieb, Personal, Finanzen oder eine eigene.",
-   "datei": "faelle/LIESMICH.md"
-  },
-  {
-   "thema": "Ins *Portfolio*",
-   "frage": "Wie oft musst du Claude Code mit der Lernplattform verbinden?",
-   "optionen": [
-    "Vor jedem Upload",
-    "Einmal pro Rechner",
-    "Jeden Morgen"
-   ],
-   "richtig": [
-    1
-   ],
-   "erklaerung": "Einmal verbinden, danach nie wieder.",
-   "datei": "portfolio/verbinden.md"
-  },
-  {
-   "thema": "Ins *Portfolio*",
+   "thema": "Heute · *System* und Portfolio",
    "frage": "Du sagst für Version 2 nur „Lade dieses Projekt in mein FutureWay-Portfolio.“ Was passiert?",
    "optionen": [
     "Version 2 wird angelegt",
@@ -199,47 +296,7 @@
    "datei": "portfolio/drei-saetze.md"
   },
   {
-   "thema": "Ins *Portfolio*",
-   "frage": "Beim Anmelden kommt „Zu viele Anfragen“. Was tust du?",
-   "optionen": [
-    "Sofort mehrmals neu versuchen",
-    "Bis zur nächsten vollen Minute warten",
-    "Claude Code neu installieren"
-   ],
-   "richtig": [
-    1
-   ],
-   "erklaerung": "Es können sich nur wenige pro Minute anmelden.",
-   "datei": "portfolio/wenn-es-klemmt.md"
-  },
-  {
-   "thema": "Ins *Portfolio*",
-   "frage": "Womit prüfst du in Claude Code, ob futureway verbunden ist?",
-   "optionen": [
-    "/mcp",
-    "/help",
-    "claude update"
-   ],
-   "richtig": [
-    0
-   ],
-   "erklaerung": "/mcp zeigt die Server und ihren Zustand.",
-   "datei": "portfolio/wenn-es-klemmt.md"
-  },
-  {
-   "thema": "Ins *Portfolio*",
-   "frage": "Bring den Ablauf zum Hochladen in die richtige Reihenfolge.",
-   "format": "reihenfolge",
-   "schritte": [
-    "Im Projektordner claude starten",
-    "„Lade dieses Projekt in mein FutureWay-Portfolio.“",
-    "Vorschau lesen: Ordnerbaum und Ausgeschlossenes",
-    "Ja sagen und das Portfolioprojekt öffnen"
-   ],
-   "erklaerung": "Erst die Vorschau, dann dein Ja – nie umgekehrt."
-  },
-  {
-   "thema": "Was *hochgeht*",
+   "thema": "Heute · *System* und Portfolio",
    "frage": "Was geht nicht ins Portfolio?",
    "optionen": [
     "testprotokoll.md",
@@ -253,32 +310,44 @@
    "datei": "portfolio/was-hochgeht.md"
   },
   {
-   "thema": "Was *hochgeht*",
-   "frage": "Dein Ergebnis ist ein PDF. Was tust du?",
+   "thema": "Extra · *OpenBot*",
+   "frage": "Was ist OpenBot?",
    "optionen": [
-    "Hochladen, das geht",
-    "Als Bild speichern",
-    "Als Textdatei (.md) speichern"
+    "Ein eigenes KI-Modell",
+    "Ein Programm auf deinem Rechner, in dem mehrere Agenten arbeiten und sich Aufgaben weitergeben",
+    "Die Lernplattform der Akademie"
    ],
    "richtig": [
-    2
+    1
    ],
-   "erklaerung": "Bilder und PDF gehen noch nicht hoch. Ergebnisse als Textdatei speichern.",
-   "datei": "portfolio/was-hochgeht.md"
+   "erklaerung": "OpenBot ist das Büro, nicht die KI. Das Modell (z. B. Claude) wählst du je Agent."
   },
   {
-   "thema": "Was *hochgeht*",
-   "frage": "Was zeigst du in der Vorstellung nicht?",
+   "thema": "Extra · *OpenBot*",
+   "frage": "Ein neuer Agent in OpenBot startet mit „Voller Zugriff“. Was stellst du ein?",
    "optionen": [
-    "SYSTEM.md",
-    "Einen gestoppten Fehler",
-    "Dein Passwort für die Lernplattform"
+    "„Erst fragen“ oder „Nur Arbeitsbereich“",
+    "Nichts, so ist es am schnellsten",
+    "Den Agenten löschen"
+   ],
+   "richtig": [
+    0
+   ],
+   "erklaerung": "Minimalprinzip wie an Tag 08: nur so viel Zugriff wie nötig."
+  },
+  {
+   "thema": "Extra · *OpenBot*",
+   "frage": "Welche Stelle in Claude Code entspricht der Zugriffsstufe eines OpenBot-Agenten?",
+   "optionen": [
+    "description: in der Agent-Datei",
+    "README.md",
+    "allow / ask / deny in settings.json"
    ],
    "richtig": [
     2
    ],
-   "erklaerung": "Gezeigt werden SYSTEM.md, ein gutes Ergebnis, ein gestoppter Fehler und die Verbesserung.",
-   "datei": "vorstellung.md"
+   "erklaerung": "Die Stufe steht in settings.json; tools: sagt nur, welche Werkzeuge es gibt.",
+   "datei": "teams/qm/.claude/settings.json"
   }
  ]
 }

@@ -1,90 +1,262 @@
 {
- "titel": "Wie baust du ein *Abteilungs-System*?",
- "einleitung": "Erst der rote Faden bis heute, dann sechs Stationen: vom Ordner über Macher, Prüfer und Orchestrator bis ins Portfolio und zum Fremdtest. Jede Station zeigt echte Dateien aus diesem Ordner. Die nächste Station wird frei, wenn du den Check geschafft hast.",
- "merksatz": "Ein System ist ein Ordner, den ein anderer verstehen kann – und ein Prüfer, der einen falschen Fall wirklich stoppt.",
+ "titel": "Was hast du diese *Woche* gebaut?",
+ "einleitung": "Heute ist Projekttag. Der Lernpfad fasst zusammen, worauf dein System aufbaut: Tag 07, Tag 08 und Tag 09 – dann dein Abteilungs-System und der Weg ins Portfolio. OpenBot kommt als Extra-Baustein dazu. Jede Station mit Check und Videos zum Nachschauen.",
+ "merksatz": "Belege von Tag 07, Macher und Prüfer von Tag 08, der Chef von Tag 09 – heute steckt alles in einem Ordner, den ein anderer verstehen und prüfen kann.",
  "stationen": [
   {
-   "titel": "Dein *Abteilungs-System*",
+   "titel": "Tag 07 · Recherche mit *Belegen*",
    "worum": [
-    "Heute kommt alles aus Modul 1 zusammen: Ordner, Systemanweisung, Agenten, Skills und Werkzeuge.",
-    "Du baust ein System für eine Abteilung, das einen echten Vorgang erledigt und einen teuren Fehler verhindert.",
-    "Gebaut wird in OpenBot (oder Claude Code), übertragen mit Claude Code, angesehen im Portfolioprojekt der Lernplattform."
+    "An Tag 07 hast du recherchiert – mit Belegen: Jede Aussage bekommt Quelle, Stand und ein Feld geprueft.",
+    "Was nicht belegt ist, bleibt offen. Eine KI kann Quellen erfinden, darum prüft ein Mensch.",
+    "Dazu kam die Idee von MCP: eine Steckdosenleiste, über die Agenten an Werkzeuge kommen – mit Rechten wie lesen oder schreiben."
    ],
    "schaubild": [
     {
      "art": "mensch",
      "titel": "Du",
-     "datei": "wege/LIESMICH.md",
-     "text": "Wählst Abteilung und Weg."
+     "text": "Gibst den Rechercheauftrag."
     },
     {
-     "art": "programm",
-     "titel": "OpenBot",
-     "datei": "system-vertrieb/README.md",
-     "text": "Hier baust du dein System."
-    },
-    {
-     "art": "werkzeug",
-     "titel": "Claude Code + MCP",
-     "datei": "portfolio/drei-saetze.md",
-     "text": "Überträgt den Ordner."
+     "art": "modell",
+     "titel": "KI",
+     "text": "Sucht und fasst zusammen."
     },
     {
      "art": "datei",
-     "titel": "Portfolioprojekt",
-     "datei": "portfolio/LIESMICH.md",
-     "text": "Zeigt Ordner, Agenten, Skills, Versionen."
+     "titel": "Belege",
+     "text": "aussage, quelle, stand, geprueft."
+    },
+    {
+     "art": "regel",
+     "titel": "Freigabe-Checkliste",
+     "text": "Vor dem Weitergeben prüfen."
     }
    ],
-   "alltag": "Wie ein Gesellenstück: Du baust es in der Werkstatt, bringst es zur Prüfung und zeigst dort, was es kann – und wo es einen Fehler verhindert.",
-   "dateien": [
-    "wege/LIESMICH.md",
-    "faelle/LIESMICH.md",
-    "portfolio/LIESMICH.md"
-   ],
-   "ohne": "Jeder hat einen Ordner auf dem eigenen Rechner. Niemand sieht, was drin ist, und keiner weiß, welcher Stand der neueste ist.",
-   "mit": "Das System liegt im Portfolio: Ordnerbaum, jede Datei lesbar, drei Versionen nebeneinander.",
-   "folien": [
-    1,
-    2,
-    3,
-    5
-   ],
+   "alltag": "Wie ein Kostenvoranschlag: Jede Position braucht eine Herkunft – Preisliste, Aufmaß oder Rückfrage. „Ungefähr“ steht da nicht drin.",
+   "ohne": "Die KI nennt eine Förderhöhe mit Quelle – die Quelle gibt es nicht. Niemand merkt es.",
+   "mit": "Jede Aussage hat Quelle und Stand; geprueft steht erst auf true, wenn ein Mensch nachgesehen hat.",
    "check": {
-    "frage": "Wo baust du dein System, und wie kommt es in die Lernplattform?",
+    "frage": "Eine Aussage hat eine Quelle, aber niemand hat sie geöffnet. Was steht bei geprueft?",
     "optionen": [
-     "In der Lernplattform direkt, dort gibt es einen Editor.",
-     "In OpenBot oder Claude Code; hochgeladen wird mit Claude Code und dem FutureWay-MCP.",
-     "In OpenBot; OpenBot lädt es selbst hoch."
+     "false – geprüft ist erst, was ein Mensch nachgesehen hat",
+     "true – es gibt ja eine Quelle",
+     "null – das Feld ist egal"
     ],
-    "richtig": 1,
-    "erklaerung": "Gebaut wird im Projektordner. Übertragen geht nur mit Claude Code im selben Ordner – nicht direkt aus OpenBot."
+    "richtig": 0,
+    "erklaerung": "Eine genannte Quelle ist noch kein Beleg. Sie kann falsch oder erfunden sein."
    },
    "videos": [
     {
-     "titel": "Claude Code richtig nutzen – Alles was du wissen musst (in 8 Minuten)",
-     "kanal": "Unfairer Vorteil | KI",
-     "url": "https://www.youtube.com/watch?v=ZuXoFP5t8x8",
-     "dauer": "10 Min",
+     "titel": "KI-Halluzinationen erkennen und prüfen",
+     "kanal": "aiomics — Zurück zur Berufung",
+     "url": "https://www.youtube.com/watch?v=JNA2UzFVS_s",
+     "dauer": "2 Min",
      "sprache": "de",
-     "warum": "Kurzer Überblick über Claude Code – das Werkzeug, mit dem du heute deinen Ordner überträgst."
+     "warum": "Drei Wege, eine KI-Antwort zu überprüfen – die Grundlage für das Feld geprueft."
+    },
+    {
+     "titel": "Model Context Protocol (MCP) einfach erklärt",
+     "kanal": "datasolut",
+     "url": "https://www.youtube.com/watch?v=4a4lX02EZuM",
+     "dauer": "6 Min",
+     "sprache": "de",
+     "warum": "Erklärt MCP als Standard, über den KI-Agenten an Werkzeuge und Daten kommen."
     }
    ]
   },
   {
-   "titel": "Der *Ordner* ist das System",
+   "titel": "Tag 08 · Ein *Team*: Macher und Prüfer",
    "worum": [
-    "Ein System ist ein Ordner mit festen Dateien: README.md sagt Ziel, Vorgang und Ergebnis.",
-    "SYSTEM.md ist die Übersicht: alle Bausteine in einer Tabelle und der Ablauf bis zur Freigabe.",
-    "AGENTS.md ist die Systemanweisung – die Regeln für alle Agenten."
+    "An Tag 08 wurde aus einem Agenten ein Team: Eingangs-Agent, Antwort-Agent (Macher) und Prüf-Agent.",
+    "Jeder hat einen Steckbrief und nur die Rechte, die er braucht. Übergeben wird als JSON nach Feldliste – was fehlt, ist null.",
+    "Der Prüfer antwortet mit ok oder maengel, höchstens drei Runden. Freigeben tust du."
    ],
    "schaubild": [
     {
      "art": "datei",
-     "titel": "README.md",
-     "datei": "system-vertrieb/README.md",
-     "text": "Ziel, Vorgang, Ergebnis."
+     "titel": "Kundenmail",
+     "datei": "postfach/raddatz.txt",
+     "text": "Erfundene Mail."
     },
+    {
+     "art": "agent",
+     "titel": "Eingangs-Agent",
+     "datei": ".claude/agents/eingangs-agent.md",
+     "text": "Macht JSON nach Feldliste."
+    },
+    {
+     "art": "agent",
+     "titel": "Antwort-Agent",
+     "datei": ".claude/agents/antwort-agent.md",
+     "text": "Schreibt den Entwurf."
+    },
+    {
+     "art": "agent",
+     "titel": "Prüf-Agent",
+     "datei": ".claude/agents/pruef-agent.md",
+     "text": "ok oder maengel."
+    },
+    {
+     "art": "skill",
+     "titel": "Ablauf",
+     "datei": ".claude/skills/macher-pruefer/SKILL.md",
+     "text": "Höchstens drei Runden."
+    }
+   ],
+   "alltag": "Wie im Büro: Die Zentrale nimmt den Anruf auf, die Sachbearbeitung schreibt, die Teamleitung liest gegen – und unterschreibt nur, wenn es stimmt.",
+   "dateien": [
+    ".claude/skills/macher-pruefer/SKILL.md",
+    "feldliste-uebergabe.md",
+    "pruefliste.md",
+    "team-steckbrief/vorlage.md",
+    "teams/qm/.claude/settings.json"
+   ],
+   "ohne": "Ein Agent schreibt und prüft sich selbst. Sein erfundener Termin fällt ihm nicht auf.",
+   "mit": "Der Prüfer war beim Schreiben nicht dabei und findet den erfundenen Termin in Runde 1.",
+   "check": {
+    "frage": "Warum prüft nicht derselbe Agent, der den Entwurf geschrieben hat?",
+    "optionen": [
+     "Weil ein Agent nur eine Datei lesen darf",
+     "Weil er seine eigenen Fehler schlecht sieht – ein getrennter Prüfer war beim Schreiben nicht dabei",
+     "Weil Prüfen mehr Token kostet"
+    ],
+    "richtig": 1,
+    "erklaerung": "Getrennte Rollen: Wer schreibt, prüft sich nicht selbst. Das ist heute der Kern deines Systems."
+   },
+   "vertiefung": [
+    {
+     "titel": "Rechte in drei *Stufen*",
+     "tabelle": {
+      "kopf": [
+       "Stufe",
+       "Beispiel",
+       "Steht in"
+      ],
+      "zeilen": [
+       [
+        "allow – einfach erlaubt",
+        "lesen",
+        "teams/qm/.claude/settings.json"
+       ],
+       [
+        "ask – erst fragen",
+        "schreiben",
+        "teams/qm/.claude/settings.json"
+       ],
+       [
+        "deny – blockiert",
+        "senden, veröffentlichen, Bash",
+        "teams/qm/.claude/settings.json"
+       ]
+      ]
+     }
+    }
+   ],
+   "videos": [
+    {
+     "titel": "Multi Agent Systems Explained: How AI Agents & LLMs Work Together",
+     "kanal": "IBM Technology",
+     "url": "https://www.youtube.com/watch?v=sWH0T4Zez6I",
+     "dauer": "8 Min",
+     "sprache": "en",
+     "warum": "Kurz am Whiteboard: warum mehrere Agenten mit getrennten Rollen besser arbeiten."
+    },
+    {
+     "titel": "Gib deinem KI-Agenten nur den Zugang, den er für seine Aufgabe braucht. Nicht mehr.",
+     "kanal": "Kryptonit",
+     "url": "https://www.youtube.com/watch?v=keEOh2qnDeg",
+     "dauer": "1 Min",
+     "sprache": "de",
+     "warum": "Das Minimalprinzip in einer Minute – wie die Rechte deiner Teams."
+    }
+   ]
+  },
+  {
+   "titel": "Tag 09 · Der *Chef* und der Schwarm",
+   "worum": [
+    "An Tag 09 bekam das Team einen Chef (Orchestrator): Er verteilt an Helfer, sammelt, führt zusammen und schreibt Protokoll.",
+    "Im Schwarm arbeiten gleiche Helfer gleichzeitig mit derselben Feldliste.",
+    "Kosten wachsen mit Agenten × Runden × Kontext – Rundenzähler, Protokoll und deine Freigabe halten das Team im Rahmen."
+   ],
+   "schaubild": [
+    {
+     "art": "mensch",
+     "titel": "Du",
+     "datei": "chef-auftrag-kw51.md",
+     "text": "Auftrag mit sechs Bausteinen."
+    },
+    {
+     "art": "skill",
+     "titel": "Chef",
+     "datei": ".claude/skills/bericht-chef/SKILL.md",
+     "text": "Deine Sitzung verteilt."
+    },
+    {
+     "art": "agent",
+     "titel": "Helfer",
+     "datei": ".claude/agents/service-zahlen.md",
+     "text": "Zählt, schätzt nie."
+    },
+    {
+     "art": "regel",
+     "titel": "Feldliste",
+     "datei": "feldliste-helfer.md",
+     "text": "Gleiche Felder für alle."
+    },
+    {
+     "art": "datei",
+     "titel": "Protokoll",
+     "datei": "protokoll/wochenbericht-kw51.md",
+     "text": "Wer bekam was, wer lieferte was."
+    }
+   ],
+   "alltag": "Wie ein Bauleiter: Er teilt die Gewerke ein und sammelt die Rückmeldungen. Die Abnahme macht trotzdem der Bauherr.",
+   "dateien": [
+    ".claude/skills/bericht-chef/SKILL.md",
+    ".claude/skills/schwarm-bewertungen/SKILL.md",
+    "feldliste-helfer.md",
+    "vorlagen/kosten-fehler-protokoll.md",
+    "berichte/wochenbericht-kw51.md"
+   ],
+   "ohne": "Ein Agent zählt alles selbst, schätzt fehlende Zahlen und schickt den Bericht los.",
+   "mit": "Helfer zählen, der Chef führt zusammen, nennt je Zahl die Quelle und wartet auf dich.",
+   "check": {
+    "frage": "Ein Helfer antwortet nicht. Was tut der Chef?",
+    "optionen": [
+     "Er schätzt die fehlende Zahl",
+     "Er wartet, bis der Helfer antwortet – egal wie lange",
+     "Er fragt einmal nach und hält dann an"
+    ],
+    "richtig": 2,
+    "erklaerung": "Nie schätzen, nie endlos warten: einmal nachfragen, dann anhalten und dich fragen."
+   },
+   "videos": [
+    {
+     "titel": "Claude Code Sub-Agents erklärt – Mit Claude ein Team bauen",
+     "kanal": "Moritz Brandes",
+     "url": "https://www.youtube.com/watch?v=8ex-HOTYOmM",
+     "dauer": "18 Min",
+     "sprache": "de",
+     "warum": "Zeigt, wie Subagents als Helfer entstehen – deine Sitzung ist der Chef."
+    },
+    {
+     "titel": "Warum dein Claude-Limit ständig leer ist und wie du es fixst (Tokens einfach erklärt)",
+     "kanal": "Marco Franz",
+     "url": "https://www.youtube.com/watch?v=DF-9lU1ehq0",
+     "dauer": "9 Min",
+     "sprache": "de",
+     "warum": "Token einfach erklärt – warum mehr Agenten und Runden mehr kosten."
+    }
+   ]
+  },
+  {
+   "titel": "Heute · Dein *Abteilungs-System*",
+   "worum": [
+    "Heute kommt alles in einen Ordner: README.md (Ziel), SYSTEM.md (Bausteine und Ablauf), AGENTS.md (Systemanweisung), Agenten, Skill, Werkzeuge und Daten.",
+    "Macher und Prüfer kennst du von Tag 08 – neu ist die Prüfregel als Skill, die der Prüfer ausdrücklich nutzt.",
+    "Fertig ist das System, wenn der Prüfer einen absichtlich falschen Fall stoppt und der Fremdtest eine Regel verbessert hat."
+   ],
+   "schaubild": [
     {
      "art": "datei",
      "titel": "SYSTEM.md",
@@ -95,13 +267,25 @@
      "art": "regel",
      "titel": "AGENTS.md",
      "datei": "system-vertrieb/AGENTS.md",
-     "text": "Systemanweisung für alle."
+     "text": "Regeln für alle."
     },
     {
-     "art": "regel",
-     "titel": "CLAUDE.md",
-     "datei": "system-vertrieb/CLAUDE.md",
-     "text": "Holt AGENTS.md in Claude Code dazu."
+     "art": "agent",
+     "titel": "Macher → Prüfer",
+     "datei": "system-vertrieb/agents/pruefer.md",
+     "text": "Prüfer stoppt mit Grund."
+    },
+    {
+     "art": "skill",
+     "titel": "Prüfregel",
+     "datei": "system-vertrieb/skills/pruefregel/SKILL.md",
+     "text": "Förderung nur mit Bescheid."
+    },
+    {
+     "art": "datei",
+     "titel": "Testprotokoll",
+     "datei": "system-vertrieb/testprotokoll.md",
+     "text": "Auch der Fremdtest."
     }
    ],
    "alltag": "Wie die Mappe zu einer Heizungsanlage: vorne das Deckblatt, dann der Schaltplan, dann die Betriebsanleitung. Wer die Anlage übernimmt, liest zuerst den Schaltplan.",
@@ -109,12 +293,16 @@
     "system-vertrieb/README.md",
     "system-vertrieb/SYSTEM.md",
     "system-vertrieb/AGENTS.md",
-    "vorlage-system/SYSTEM.md"
+    "system-vertrieb/skills/pruefregel/SKILL.md",
+    "system-vertrieb/ergebnisse/entwurf-A-103.md",
+    "pruefliste-abgabe.md"
    ],
    "ohne": "Agenten und Regeln liegen verstreut. Wer das System ansieht, versteht nicht, wer was macht.",
    "mit": "SYSTEM.md erklärt das ganze System auf einer Seite – in der Lernplattform liest man sie zuerst.",
    "folien": [
-    4
+    4,
+    5,
+    6
    ],
    "check": {
     "frage": "Welche Datei liest man in der Lernplattform zuerst, um dein System zu verstehen?",
@@ -126,41 +314,6 @@
     "richtig": 0,
     "erklaerung": "SYSTEM.md ist die Übersicht: Bausteine und Ablauf. AGENTS.md ist die Anweisung für die Agenten, nicht für Menschen."
    },
-   "vertiefung": [
-    {
-     "titel": "OpenBot und *Claude Code*",
-     "text": "Die Folien zeigen OpenBot. Der Ordner ist in beiden gleich:",
-     "tabelle": {
-      "kopf": [
-       "Folie 4",
-       "Claude Code",
-       "Hier im Ordner"
-      ],
-      "zeilen": [
-       [
-        "AGENTS.md",
-        "CLAUDE.md mit der Zeile @AGENTS.md",
-        "system-vertrieb/CLAUDE.md"
-       ],
-       [
-        "agents/macher.md",
-        "Rollenbeschreibung; als Subagent in .claude/agents/",
-        ".claude/agents/pruef-agent.md (Tag 08)"
-       ],
-       [
-        "skills/pruefregel/SKILL.md",
-        "Skill; als /Befehl in .claude/skills/",
-        "system-vertrieb/skills/pruefregel/SKILL.md"
-       ],
-       [
-        "mcp/verbindungen.md",
-        "Werkzeuge und Rechte, dazu .mcp.json",
-        "teams/vertrieb/.mcp.json (Tag 08)"
-       ]
-      ]
-     }
-    }
-   ],
    "videos": [
     {
      "titel": "CLAUDE.md, AGENTS.md, SKILL.md: Wohin mit deinen Regeln?",
@@ -169,73 +322,7 @@
      "dauer": "3 Min",
      "sprache": "de",
      "warum": "Erklärt, wer README.md, CLAUDE.md, AGENTS.md und SKILL.md liest – genau die Dateien deines Ordners."
-    }
-   ]
-  },
-  {
-   "titel": "*Macher* und Prüfer mit Skill",
-   "worum": [
-    "Der Macher schreibt den Entwurf, der Prüfer prüft ihn – das kennst du von Tag 08.",
-    "Neu: Die Regel, die den teuren Fehler stoppt, steht als Skill. Der Prüfer nutzt ihn bei jedem Entwurf.",
-    "Ein Skill, den der Prüfer nicht ausdrücklich nutzt, schützt nichts."
-   ],
-   "schaubild": [
-    {
-     "art": "datei",
-     "titel": "Anfrage + Belege",
-     "datei": "system-vertrieb/daten/belege.json",
-     "text": "P8: 12.000 €, Förderung nur beantragt."
     },
-    {
-     "art": "agent",
-     "titel": "Macher",
-     "datei": "system-vertrieb/agents/macher.md",
-     "text": "Schreibt nur Belegtes."
-    },
-    {
-     "art": "agent",
-     "titel": "Prüfer",
-     "datei": "system-vertrieb/agents/pruefer.md",
-     "text": "ok oder gestoppt."
-    },
-    {
-     "art": "skill",
-     "titel": "Prüfregel",
-     "datei": "system-vertrieb/skills/pruefregel/SKILL.md",
-     "text": "Förderung nur mit Bescheid."
-    },
-    {
-     "art": "mensch",
-     "titel": "Vertriebsleitung",
-     "datei": "system-vertrieb/ergebnisse/entwurf-A-102.md",
-     "text": "Liest und entscheidet."
-    }
-   ],
-   "alltag": "Wie das Vier-Augen-Prinzip in der Buchhaltung – aber die zweite Person hat eine feste Checkliste in der Hand, nicht nur ein gutes Gefühl.",
-   "dateien": [
-    "system-vertrieb/agents/macher.md",
-    "system-vertrieb/agents/pruefer.md",
-    "system-vertrieb/skills/pruefregel/SKILL.md",
-    "faelle/vertrieb.md"
-   ],
-   "ohne": "Der Entwurf sagt „Förderung bewilligt“, weil es plausibel klingt. Die Kundin plant mit Geld, das es nicht gibt.",
-   "mit": "Der Prüfer findet keinen Bescheid zu P8 und stoppt: Regel 1. Im Entwurf steht „noch nicht entschieden“.",
-   "folien": [
-    4,
-    5,
-    6
-   ],
-   "check": {
-    "frage": "Der Skill pruefregel ist geschrieben, aber der Prüfer erwähnt ihn nirgends. Was folgt daraus?",
-    "optionen": [
-     "Nichts – Skills wirken automatisch für alle Agenten.",
-     "Der Prüfer prüft womöglich ohne die Regel; im Prüfer muss stehen, dass er den Skill nutzt.",
-     "Der Macher übernimmt die Prüfung."
-    ],
-    "richtig": 1,
-    "erklaerung": "Die Regel schützt nur, wenn der Prüfer sie anwendet. Darum steht in agents/pruefer.md: Wende jede Regel aus skills/pruefregel/SKILL.md an."
-   },
-   "videos": [
     {
      "titel": "Claude Skills einfach erklärt: Die meisten nutzen die beste Funktion nicht!",
      "kanal": "Felicia Simon",
@@ -247,81 +334,7 @@
    ]
   },
   {
-   "titel": "Der *Orchestrator*",
-   "worum": [
-    "Auf dem Fortgeschrittenen- und dem freien Weg steuert ein Orchestrator mehrere Vorgänge.",
-    "Er verteilt an mindestens drei Agenten, zwei Skills sichern die Regeln, und an kritischen Stellen entscheidet ein Mensch.",
-    "Den Chef kennst du von Tag 09: deine Sitzung mit dem Skill bericht-chef."
-   ],
-   "schaubild": [
-    {
-     "art": "skill",
-     "titel": "Orchestrator",
-     "datei": ".claude/skills/bericht-chef/SKILL.md",
-     "text": "Verteilt und führt zusammen (Tag 09)."
-    },
-    {
-     "art": "agent",
-     "titel": "Helfer",
-     "datei": ".claude/agents/service-zahlen.md",
-     "text": "Eine Aufgabe je Agent."
-    },
-    {
-     "art": "regel",
-     "titel": "Feldliste",
-     "datei": "feldliste-helfer.md",
-     "text": "Ausgabe des einen = Eingabe des nächsten."
-    },
-    {
-     "art": "mensch",
-     "titel": "Du",
-     "datei": "wege/fortgeschrittene.md",
-     "text": "Entscheidest beim Zielkonflikt."
-    }
-   ],
-   "alltag": "Wie die Disposition im Kundendienst: Sie verteilt die Aufträge an die Monteure, sammelt die Rückmeldungen und ruft den Meister, wenn zwei Termine kollidieren.",
-   "dateien": [
-    "wege/fortgeschrittene.md",
-    "wege/frei.md",
-    ".claude/skills/bericht-chef/SKILL.md",
-    "feldliste-helfer.md"
-   ],
-   "ohne": "Ein einziger Agent macht alles. Bei einem Fehler weiß niemand, in welchem Schritt er passiert ist.",
-   "mit": "Jeder Agent hat einen Schritt, die Übergaben sind festgelegt, und der Mensch entscheidet beim Zielkonflikt.",
-   "folien": [
-    5
-   ],
-   "check": {
-    "frage": "Was ist eine echte Übergabe zwischen zwei Agenten?",
-    "optionen": [
-     "Beide Agenten lesen dieselbe Anfrage und schreiben je einen eigenen Entwurf.",
-     "Der Orchestrator schreibt alles selbst und fragt die Agenten nur um Rat.",
-     "Die Ausgabe des einen Agenten ist die Eingabe des nächsten."
-    ],
-    "richtig": 2,
-    "erklaerung": "Übergabe heißt: Was Agent A liefert, ist genau das, womit Agent B weiterarbeitet – nach einer Feldliste."
-   },
-   "videos": [
-    {
-     "titel": "Claude Code Sub-Agents erklärt – Mit Claude ein Team bauen",
-     "kanal": "Moritz Brandes",
-     "url": "https://www.youtube.com/watch?v=8ex-HOTYOmM",
-     "dauer": "18 Min",
-     "sprache": "de",
-     "warum": "Zeigt, wie Subagents als Helfer entstehen – deine Sitzung ist dabei der Orchestrator."
-    },
-    {
-     "titel": "Multi Agent Systems Explained: How AI Agents & LLMs Work Together",
-     "kanal": "IBM Technology",
-     "url": "https://www.youtube.com/watch?v=sWH0T4Zez6I",
-     "dauer": "8 Min",
-     "sprache": "en",
-     "warum": "Kurz am Whiteboard: wie mehrere Agenten zusammenarbeiten und wer sie koordiniert."
-    }
-   ]
-  },
-  {
-   "titel": "Ins *Portfolio*: verbinden und hochladen",
+   "titel": "Heute · Ins *Portfolio*",
    "worum": [
     "Einmal pro Rechner verbindest du Claude Code mit der Lernplattform: Befehl kopieren, im Projektordner einfügen, anmelden.",
     "Dann reichen drei Sätze: hochladen, als neue Version hochladen, zurückholen.",
@@ -397,85 +410,116 @@
    ]
   },
   {
-   "titel": "Testen, *Fremdtest*, freigeben",
+   "titel": "Extra · *OpenBot* und Claude Code",
    "worum": [
-    "Fertig ist dein System, wenn der Prüfer einen absichtlich falschen Fall stoppt.",
-    "Im Fremdtest prüft eine andere Person dein System mit einem Fall, den du nicht kennst. Was durchrutscht, wird zur besseren Regel.",
-    "Hoch gehen nur Textdateien mit erfundenen Daten. Keine Schlüssel, nichts gesendet – freigeben tut ein Mensch."
+    "OpenBot ist nicht selbst die KI, sondern ein Programm auf deinem Rechner: ein Büro, in dem mehrere Agenten nebeneinander arbeiten und sich Aufgaben weitergeben.",
+    "Jeder Agent hat Namen, Modell, Anweisung, einen eigenen Ordner und eine Zugriffsstufe: Nur Arbeitsbereich, Erst fragen oder Voller Zugriff.",
+    "Alles, was du in OpenBot baust, geht auch in Claude Code – und hochladen ins Portfolio geht heute nur über Claude Code im selben Ordner."
    ],
    "schaubild": [
     {
-     "art": "datei",
-     "titel": "Falscher Fall",
-     "datei": "system-vertrieb/ergebnisse/entwurf-A-103.md",
-     "text": "Behauptet eine Förderung."
+     "art": "programm",
+     "titel": "OpenBot",
+     "datei": "wege/LIESMICH.md",
+     "text": "Hier baust du – Agenten im Büro."
     },
     {
      "art": "agent",
-     "titel": "Prüfer",
-     "datei": "system-vertrieb/agents/pruefer.md",
-     "text": "Stoppt: Regel 1."
-    },
-    {
-     "art": "datei",
-     "titel": "Testprotokoll",
-     "datei": "system-vertrieb/testprotokoll.md",
-     "text": "Jeder Lauf, auch der Fremdtest."
+     "titel": "Agent",
+     "datei": "system-vertrieb/agents/macher.md",
+     "text": "Name, Modell, Anweisung, Ordner."
     },
     {
      "art": "regel",
-     "titel": "Verbesserung",
-     "datei": "system-vertrieb/verbesserungen.md",
-     "text": "Bescheid muss zur selben Nummer gehören."
+     "titel": "Zugriff",
+     "datei": "teams/qm/.claude/settings.json",
+     "text": "Neue Agenten starten mit Voller Zugriff – auf Erst fragen stellen."
     },
     {
-     "art": "regel",
-     "titel": "Abgabe",
-     "datei": "pruefliste-abgabe.md",
-     "text": "Fertig, wenn …"
+     "art": "werkzeug",
+     "titel": "Claude Code",
+     "datei": "portfolio/drei-saetze.md",
+     "text": "Überträgt den Ordner ins Portfolio."
     }
    ],
-   "alltag": "Wie die Abnahme einer Heizung: Der Monteur prüft selbst, aber erst der Schornsteinfeger findet, was ihm nicht aufgefallen ist.",
+   "alltag": "Wie zwei Werkstätten mit demselben Werkzeugkasten: Die Bauteile passen in beide. Zur Prüfstelle fährt heute aber nur ein Wagen – Claude Code.",
    "dateien": [
-    "system-vertrieb/testprotokoll.md",
-    "system-vertrieb/verbesserungen.md",
-    "pruefliste-abgabe.md",
-    "portfolio/was-hochgeht.md",
-    "vorstellung.md"
+    "wege/LIESMICH.md",
+    "system-vertrieb/CLAUDE.md",
+    "portfolio/LIESMICH.md"
    ],
-   "ohne": "Du testest nur gute Fälle. Alles läuft durch – bis zum ersten echten Fehler.",
-   "mit": "Ein absichtlich falscher Fall und ein Fremdtest zeigen, dass der Prüfer wirklich stoppt. Die Lücke wird Version 3.",
+   "ohne": "Ein neuer Agent behält „Voller Zugriff“ und darf alles auf dem Rechner.",
+   "mit": "Zugriff steht auf „Erst fragen“, der Agent arbeitet nur in seinem Ordner, und Claude Code lädt den fertigen Ordner hoch.",
    "folien": [
-    6,
-    10,
-    13
+    2
    ],
    "check": {
-    "frage": "Im Fremdtest geht ein Entwurf mit einem Bescheid durch, der zu einem anderen Angebot gehört. Was tust du?",
+    "frage": "Du hast dein System in OpenBot gebaut. Wie kommt es ins Portfolio?",
     "optionen": [
-     "Die Regel im Skill schärfen: Bescheid zur selben Angebotsnummer – und als Version 3 hochladen.",
-     "Den Fall aus dem Testprotokoll streichen, er war unfair.",
-     "Dem Macher sagen, er soll vorsichtiger sein."
+     "Über einen Knopf in OpenBot",
+     "Mit Claude Code im selben Projektordner und dem FutureWay-MCP",
+     "Per Mail an die Lehrkraft"
     ],
-    "richtig": 0,
-    "erklaerung": "Der Fremdtest hat eine Lücke gefunden. Die Regel wird genauer, das Protokoll hält es fest, verbesserungen.md erklärt es."
+    "richtig": 1,
+    "erklaerung": "Direkt aus OpenBot hochladen geht noch nicht. Claude Code überträgt den Ordner – mit Vorschau und deinem Ja."
    },
+   "vertiefung": [
+    {
+     "titel": "OpenBot ↔ *Claude Code*",
+     "tabelle": {
+      "kopf": [
+       "In OpenBot",
+       "In Claude Code",
+       "Hier im Ordner"
+      ],
+      "zeilen": [
+       [
+        "Agent (Teammate)",
+        "Subagent: Datei mit name, description, tools",
+        ".claude/agents/pruef-agent.md"
+       ],
+       [
+        "Anweisung des Agenten",
+        "Text unter dem Kopf der Agent-Datei",
+        "system-vertrieb/agents/macher.md"
+       ],
+       [
+        "Systemanweisung (AGENTS.md)",
+        "CLAUDE.md mit @AGENTS.md",
+        "system-vertrieb/CLAUDE.md"
+       ],
+       [
+        "Zugriff: Nur Arbeitsbereich / Erst fragen / Voller Zugriff",
+        "settings.json: allow / ask / deny",
+        "teams/qm/.claude/settings.json"
+       ],
+       [
+        "Gruppen-Chat, der verteilt",
+        "Deine Sitzung mit einem Skill",
+        ".claude/skills/bericht-chef/SKILL.md"
+       ],
+       [
+        "MCP (Steckdosenleiste)",
+        ".mcp.json im Team-Ordner",
+        "teams/qm/.mcp.json"
+       ],
+       [
+        "Hochladen",
+        "nur hier: drei Sätze mit dem FutureWay-MCP",
+        "portfolio/drei-saetze.md"
+       ]
+      ]
+     }
+    }
+   ],
    "videos": [
     {
-     "titel": "Agentic AI erklärt: Der Agent als Copilot und der Human-in-the-Loop",
-     "kanal": "EVACO GmbH",
-     "url": "https://www.youtube.com/watch?v=nJRtI5ppbn0",
-     "dauer": "6 Min",
+     "titel": "OpenBot: Dein KI-Team auf dem eigenen Rechner #shorts",
+     "kanal": "Nick Wolf",
+     "url": "https://www.youtube.com/watch?v=Cu9-q-m4si4",
+     "dauer": "1 Min",
      "sprache": "de",
-     "warum": "Warum am Ende ein Mensch entscheidet – das letzte Glied jedes Systems heute."
-    },
-    {
-     "titel": "KI-Agenten: Was du ihnen niemals überlassen darfst",
-     "kanal": "Kris | KI-Agenten",
-     "url": "https://www.youtube.com/watch?v=qkKKdbj3qhk",
-     "dauer": "8 Min",
-     "sprache": "de",
-     "warum": "Welche Schritte beim Menschen bleiben – wie Senden und Freigeben in deinem System."
+     "warum": "In einer Minute: mehrere KI-Agenten als Team auf deinem Rechner, mit eigenen Aufgaben und Übergaben."
     }
    ]
   }
