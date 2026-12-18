@@ -25,5 +25,34 @@
       "Orchestrator obendrauf: Der Chef-Ablauf von Tag 09 (.claude/skills/bericht-chef/SKILL.md) verteilt mehrere Anfragen aus system-vertrieb/daten/anfragen.json an Macher und Prüfer.",
       "Ein Fall aus faelle/ (Marketing, Personal oder Finanzen) als eigenes System aus vorlage-system/ bauen und mit einem Fremdtest prüfen lassen."
     ]
+  },
+  "agenda": {
+    "ziel": "Heute ist *freier Projekttag*: Du probierst aus, was du in den letzten 9 Tagen gelernt hast – an einem eigenen Abteilungs-System.",
+    "punkte": [
+      {
+        "titel": "1 · Weg und Abteilung wählen",
+        "text": "Marketing, Vertrieb, Personal, Finanzen oder eine eigene – als Anfänger, Fortgeschrittene oder Frei. Wechseln ist jederzeit erlaubt."
+      },
+      {
+        "titel": "2 · Deinen Werkzeugkasten packen",
+        "text": "CLAUDE.md und AGENTS.md (Tag 03), Prüfschleife und Freigabe (Tag 05), JSON mit null (Tag 06), Belege und Rechte (Tag 07), Macher und Prüfer (Tag 08), Chef und Schwarm (Tag 09). Wiederholen im Lernpfad."
+      },
+      {
+        "titel": "3 · Dein System als Ordner bauen",
+        "text": "README, SYSTEM.md, AGENTS.md, Agenten, Skill, Werkzeuge und Daten – Vorlage in vorlage-system/, Beispiel in system-vertrieb/."
+      },
+      {
+        "titel": "4 · Testen und verbessern",
+        "text": "Dein Prüfer stoppt einen absichtlich falschen Fall. Der Fremdtest findet eine Lücke, du schärfst eine Regel."
+      },
+      {
+        "titel": "5 · Zeigen",
+        "text": "Drei Versionen im Portfolio, 5 Minuten Vorstellung: SYSTEM.md, ein gutes Ergebnis, ein gestoppter Fehler, deine Verbesserung."
+      },
+      {
+        "titel": "Immer",
+        "text": "Alle Daten sind erfunden. Keine Schlüssel. Gesendet wird nichts."
+      }
+    ]
   }
 }

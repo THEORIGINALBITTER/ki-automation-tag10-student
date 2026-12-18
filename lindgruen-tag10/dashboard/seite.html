@@ -112,6 +112,8 @@ details>div{padding-bottom:14px}
 .karten{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
 .karten div{border:1px solid var(--linie);border-radius:10px;padding:10px 12px}
 .karten b{display:block}
+.agenda-ziel{font-size:1.08em;margin:0 0 12px}
+.agenda-liste{list-style:none;padding-left:0;margin:0}.agenda-liste li{margin:10px 0}.agenda-liste li b{display:block}.agenda-liste li span{color:var(--leise)}
 .korrektur{border:2px solid light-dark(#b3261e,#ff8a80);background:color-mix(in srgb,light-dark(#b3261e,#ff8a80) 7%,var(--flaeche));border-radius:10px;padding:10px 14px;margin-top:18px}.korrektur>b{color:light-dark(#b3261e,#ff8a80)}.korrektur p{margin-top:4px}.korrektur.hinweis{border-color:var(--akzent);background:color-mix(in srgb,var(--akzent) 6%,var(--flaeche))}.korrektur.hinweis>b{color:var(--akzent)}
 .notiz{border-left:3px solid var(--akzent);padding:8px 14px;margin-top:18px;background:var(--bg);border-radius:0 8px 8px 0}
 /* Lernpfad */
@@ -399,7 +401,16 @@ $('kennzahlen').replaceChildren(
   el('div', {}, el('b', {}, folien.length), el('span', { class: 'leise' }, 'Folien')),
   el('div', {}, el('b', {}, uebungen.length), el('span', { class: 'leise' }, 'Übungen')),
   el('div', {}, el('b', {}, nachTyp('abfrage').length), el('span', { class: 'leise' }, 'Abfragen')));
-$('agenda').replaceChildren(agenda ? el('ul', {}, (agenda.daten.punkte || []).map(p => el('li', {}, akzent(p)))) : el('p', { class: 'leise' }, 'Keine Agenda-Folie.'));
+// Agenda: eigene aus tag.json (agenda: {ziel, punkte: [Text | {titel, text}]}) vor der ersten Aufzählungsfolie
+if (tag.agenda?.punkte?.length) {
+  const a = tag.agenda;
+  $('agenda').replaceChildren(
+    a.ziel ? el('p', { class: 'agenda-ziel' }, akzent(a.ziel)) : '',
+    el('ol', { class: 'agenda-liste' }, a.punkte.map(p => typeof p === 'string' ? el('li', {}, akzent(p))
+      : el('li', {}, el('b', {}, akzent(p.titel || '')), p.text ? el('span', {}, akzent(p.text)) : ''))));
+} else {
+  $('agenda').replaceChildren(agenda ? el('ul', {}, (agenda.daten.punkte || []).map(p => el('li', {}, akzent(p)))) : el('p', { class: 'leise' }, 'Keine Agenda-Folie.'));
+}
 $('ablaufliste').replaceChildren(...(ablauf?.daten.karten || []).map(k => el('div', {}, el('b', {}, k.titel), k.text)));
 $('uebungen').replaceChildren(...uebungen.map(f => {
   const d = f.daten;
